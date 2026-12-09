@@ -1,0 +1,34 @@
+{
+  "user_id": "sim_user_08",
+  "case_name": "sim_user_08_eval",
+  "inventory_profile": "pneumatic_finish_kit",
+  "explicitly_selected_tools": [
+    "pneumatic nailer",
+    "clamps"
+  ],
+  "dependency_added_tools": [
+    "air compressor"
+  ],
+  "effective_tools": [
+    "pneumatic nailer",
+    "air compressor",
+    "clamps"
+  ],
+  "selected_tools": [
+    "pneumatic nailer",
+    "air compressor",
+    "clamps"
+  ],
+  "queries": [
+    "build garage shelving",
+    "level floor joists",
+    "plumbing pipe repair",
+    "finish baseboard trim",
+    "pocket hole cabinet",
+    "repair wooden chair",
+    "install shelf bracket",
+    "build planter box",
+    "drill anchor holes",
+    "clamp glued boards"
+  ]
+}

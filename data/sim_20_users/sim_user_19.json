@@ -1,0 +1,31 @@
+{
+  "user_id": "sim_user_19",
+  "case_name": "sim_user_19_eval",
+  "inventory_profile": "cordless_drill_kit",
+  "explicitly_selected_tools": [
+    "drill"
+  ],
+  "dependency_added_tools": [
+    "drill bits"
+  ],
+  "effective_tools": [
+    "drill",
+    "drill bits"
+  ],
+  "selected_tools": [
+    "drill",
+    "drill bits"
+  ],
+  "queries": [
+    "build planter box",
+    "plumbing pipe repair",
+    "install shelf bracket",
+    "pocket hole cabinet",
+    "cut framing lumber",
+    "install utility hooks",
+    "repair wooden chair",
+    "level deck posts",
+    "frame basement wall",
+    "water heater maintenance"
+  ]
+}

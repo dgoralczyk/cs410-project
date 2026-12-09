@@ -1,0 +1,37 @@
+{
+  "user_id": "sim_user_04",
+  "case_name": "sim_user_04_eval",
+  "inventory_profile": "tile_and_bath_kit",
+  "explicitly_selected_tools": [
+    "tiling trowel",
+    "level",
+    "drill"
+  ],
+  "dependency_added_tools": [
+    "drill bits"
+  ],
+  "effective_tools": [
+    "tiling trowel",
+    "level",
+    "drill",
+    "drill bits"
+  ],
+  "selected_tools": [
+    "tiling trowel",
+    "level",
+    "drill",
+    "drill bits"
+  ],
+  "queries": [
+    "tile backsplash wall",
+    "cut framing lumber",
+    "build garage shelving",
+    "install utility hooks",
+    "install cabinet hinges",
+    "plumbing pipe repair",
+    "level floor joists",
+    "install shelf bracket",
+    "grout ceramic tile",
+    "water heater maintenance"
+  ]
+}

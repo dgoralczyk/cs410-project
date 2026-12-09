@@ -1,0 +1,37 @@
+{
+  "user_id": "sim_user_07",
+  "case_name": "sim_user_07_eval",
+  "inventory_profile": "tile_and_bath_kit",
+  "explicitly_selected_tools": [
+    "tiling trowel",
+    "level",
+    "drill"
+  ],
+  "dependency_added_tools": [
+    "drill bits"
+  ],
+  "effective_tools": [
+    "tiling trowel",
+    "level",
+    "drill",
+    "drill bits"
+  ],
+  "selected_tools": [
+    "tiling trowel",
+    "level",
+    "drill",
+    "drill bits"
+  ],
+  "queries": [
+    "install cabinet hinges",
+    "sand metal weld",
+    "water heater maintenance",
+    "level floor joists",
+    "plumbing pipe repair",
+    "cut framing lumber",
+    "trim molding corners",
+    "finish baseboard trim",
+    "pocket hole cabinet",
+    "drill anchor holes"
+  ]
+}

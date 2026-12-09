@@ -1,0 +1,1255 @@
+========================================================================================
+RUN @ 2026-12-07 01:36:31 | users: sim_user_01, sim_user_02, sim_user_03, sim_user_04, sim_user_05, sim_user_06, sim_user_07, sim_user_08, sim_user_09, sim_user_10, sim_user_11, sim_user_12, sim_user_13, sim_user_14, sim_user_15, sim_user_16, sim_user_17, sim_user_18, sim_user_19, sim_user_20 (20 group(s))
+========================================================================================
+[Tool Selection Group 1/20] sim_user_01_eval
+  Source                    : sim_user_01.json
+  Explicitly Selected Tools : drill
+  Dependency-Added Tools    : drill bits
+  Effective Tools           : drill, drill bits
+  Query Data:
+    Query 1: "build workbench" -> 4 match(es)
+      #1 [proj_284] Walls - Show - House | final=6.8767 (bm25=6.8767, penalty=-0.0) | missing: (none)
+      #2 [proj_029] Stain - Wood - Paintbrush | final=3.3969 (bm25=6.3969, penalty=-3.0) | missing: paintbrush
+      #3 [proj_1010] Clamp - Say - Take | final=2.4795 (bm25=5.4795, penalty=-3.0) | missing: clamps
+      #4 [proj_918] Cut - Circle - Jigsaw | final=-3.5662 (bm25=5.4338, penalty=-9.0) | missing: jigsaw, paint roller, saw blades
+    Query 2: "level deck posts" -> 5 match(es)
+      #1 [proj_849] Foam - Video - Level | final=5.5547 (bm25=8.5547, penalty=-3.0) | missing: level
+      #2 [proj_413] Post - Little - Socket Wrench | final=3.8879 (bm25=9.8879, penalty=-6.0) | missing: socket wrench, level
+      #3 [proj_172] Floor - Joist - Level | final=3.5089 (bm25=6.5089, penalty=-3.0) | missing: level
+      #4 [proj_749] Difference - Products - Level | final=2.6936 (bm25=5.6936, penalty=-3.0) | missing: level
+      #5 [proj_449] Pump - Setup - Level | final=2.6605 (bm25=5.6605, penalty=-3.0) | missing: level
+    Query 3: "level floor joists" -> 5 match(es)
+      #1 [proj_172] Floor - Joist - Level | final=8.8375 (bm25=11.8375, penalty=-3.0) | missing: level
+      #2 [proj_410] Floor - Structure - Bolt | final=8.0589 (bm25=8.0589, penalty=-0.0) | missing: (none)
+      #3 [proj_533] Strapping - Joist - Drill | final=7.9727 (bm25=7.9727, penalty=-0.0) | missing: (none)
+      #4 [proj_609] Check - Square - Back | final=7.7025 (bm25=7.7025, penalty=-0.0) | missing: (none)
+      #5 [proj_538] Tape - Wire - Hole | final=7.1756 (bm25=7.1756, penalty=-0.0) | missing: (none)
+    Query 4: "pocket hole cabinet" -> 5 match(es)
+      #1 [proj_143] Dishwasher - Hole - Pipe | final=7.7436 (bm25=7.7436, penalty=-0.0) | missing: (none)
+      #2 [proj_995] Wood - Find - Filler | final=7.1615 (bm25=7.1615, penalty=-0.0) | missing: (none)
+      #3 [proj_1050] Backpack - Put - Screwdriver | final=5.8893 (bm25=8.8893, penalty=-3.0) | missing: screwdriver
+      #4 [proj_632] Pipe - Water - Drill | final=4.6476 (bm25=4.6476, penalty=-0.0) | missing: (none)
+      #5 [proj_1007] Wall - Speaker - Drill | final=4.5692 (bm25=4.5692, penalty=-0.0) | missing: (none)
+    Query 5: "water heater maintenance" -> 5 match(es)
+      #1 [proj_740] House - Turn - Check | final=5.7644 (bm25=5.7644, penalty=-0.0) | missing: (none)
+      #2 [proj_1035] Toilet - Different - Water | final=5.7392 (bm25=5.7392, penalty=-0.0) | missing: (none)
+      #3 [proj_730] Kind - Camera - Bit | final=4.0933 (bm25=4.0933, penalty=-0.0) | missing: (none)
+      #4 [proj_1039] Water - Gaskets - Socket Wrench | final=3.8647 (bm25=6.8647, penalty=-3.0) | missing: socket wrench
+      #5 [proj_136] Little - Take - Paint Roller | final=1.884 (bm25=4.884, penalty=-3.0) | missing: paint roller
+    Query 6: "hang drywall studs" -> 5 match(es)
+      #1 [proj_585] Seal - Box - Kind | final=8.7797 (bm25=8.7797, penalty=-0.0) | missing: (none)
+      #2 [proj_832] Adhesive - Drywall - Screw | final=7.4132 (bm25=7.4132, penalty=-0.0) | missing: (none)
+      #3 [proj_038] Back - Forth - Put | final=7.2502 (bm25=7.2502, penalty=-0.0) | missing: (none)
+      #4 [proj_527] Wall - Mounting - Drill | final=7.054 (bm25=7.054, penalty=-0.0) | missing: (none)
+      #5 [proj_365] Floor - Wall - Hammer | final=6.9818 (bm25=9.9818, penalty=-3.0) | missing: hammer
+    Query 7: "tile backsplash wall" -> 5 match(es)
+      #1 [proj_546] Silicone - Stone - Clear | final=8.6329 (bm25=8.6329, penalty=-0.0) | missing: (none)
+      #2 [proj_512] Tile - Tiles - Full | final=5.6268 (bm25=5.6268, penalty=-0.0) | missing: (none)
+      #3 [proj_295] Cut - Tile - Tub | final=5.1214 (bm25=5.1214, penalty=-0.0) | missing: (none)
+      #4 [proj_518] Center - Room - Lines | final=4.6175 (bm25=4.6175, penalty=-0.0) | missing: (none)
+      #5 [proj_209] Shower - Surround - Bead | final=4.6119 (bm25=4.6119, penalty=-0.0) | missing: (none)
+    Query 8: "finish baseboard trim" -> 5 match(es)
+      #1 [proj_709] Carpentry - Today - Custom | final=11.6107 (bm25=11.6107, penalty=-0.0) | missing: (none)
+      #2 [proj_1024] Put - Cindy - Painting | final=9.645 (bm25=9.645, penalty=-0.0) | missing: (none)
+      #3 [proj_595] Attach - Paneling - Baseboard | final=9.3097 (bm25=9.3097, penalty=-0.0) | missing: (none)
+      #4 [proj_1066] Screws - Put - Finish | final=5.8168 (bm25=5.8168, penalty=-0.0) | missing: (none)
+      #5 [proj_951] Primer - Derek - Colors | final=5.6712 (bm25=5.6712, penalty=-0.0) | missing: (none)
+    Query 9: "cut framing lumber" -> 5 match(es)
+      #1 [proj_009] Plate - Frame - Bottom | final=9.1461 (bm25=9.1461, penalty=-0.0) | missing: (none)
+      #2 [proj_829] Drywall - Construction - Nail | final=8.9009 (bm25=8.9009, penalty=-0.0) | missing: (none)
+      #3 [proj_915] Drywall - Wall - Adhesive | final=6.1754 (bm25=6.1754, penalty=-0.0) | missing: (none)
+      #4 [proj_367] Framing - Wall - Help | final=5.8891 (bm25=5.8891, penalty=-0.0) | missing: (none)
+      #5 [proj_295] Cut - Tile - Tub | final=4.2593 (bm25=4.2593, penalty=-0.0) | missing: (none)
+    Query 10: "cut plywood panels" -> 5 match(es)
+      #1 [proj_205] Panel - Corner - Drill | final=9.3516 (bm25=9.3516, penalty=-0.0) | missing: (none)
+      #2 [proj_954] Back - Gwen - Drill | final=5.7821 (bm25=5.7821, penalty=-0.0) | missing: (none)
+      #3 [proj_595] Attach - Paneling - Baseboard | final=5.3607 (bm25=5.3607, penalty=-0.0) | missing: (none)
+      #4 [proj_947] Patch - Wall - Drill | final=5.2911 (bm25=5.2911, penalty=-0.0) | missing: (none)
+      #5 [proj_852] Board - Measure - Drill | final=4.8627 (bm25=4.8627, penalty=-0.0) | missing: (none)
+----------------------------------------------------------------------------------------
+[Tool Selection Group 2/20] sim_user_02_eval
+  Source                    : sim_user_02.json
+  Explicitly Selected Tools : screwdriver, level
+  Dependency-Added Tools    : (none)
+  Effective Tools           : screwdriver, level
+  Query Data:
+    Query 1: "build workbench" -> 4 match(es)
+      #1 [proj_284] Walls - Show - House | final=6.8767 (bm25=6.8767, penalty=-0.0) | missing: (none)
+      #2 [proj_029] Stain - Wood - Paintbrush | final=3.3969 (bm25=6.3969, penalty=-3.0) | missing: paintbrush
+      #3 [proj_1010] Clamp - Say - Take | final=2.4795 (bm25=5.4795, penalty=-3.0) | missing: clamps
+      #4 [proj_918] Cut - Circle - Jigsaw | final=-6.5662 (bm25=5.4338, penalty=-12.0) | missing: jigsaw, paint roller, drill, saw blades
+    Query 2: "cut framing lumber" -> 5 match(es)
+      #1 [proj_009] Plate - Frame - Bottom | final=9.1461 (bm25=9.1461, penalty=-0.0) | missing: (none)
+      #2 [proj_829] Drywall - Construction - Nail | final=8.9009 (bm25=8.9009, penalty=-0.0) | missing: (none)
+      #3 [proj_915] Drywall - Wall - Adhesive | final=6.1754 (bm25=6.1754, penalty=-0.0) | missing: (none)
+      #4 [proj_367] Framing - Wall - Help | final=5.8891 (bm25=5.8891, penalty=-0.0) | missing: (none)
+      #5 [proj_291] Tub - Level - Wood | final=4.3567 (bm25=4.3567, penalty=-0.0) | missing: (none)
+    Query 3: "sand metal weld" -> 5 match(es)
+      #1 [proj_818] Joint - Compound - Tape | final=7.6082 (bm25=7.6082, penalty=-0.0) | missing: (none)
+      #2 [proj_906] Solder - Center - Pliers | final=4.5518 (bm25=7.5518, penalty=-3.0) | missing: pliers
+      #3 [proj_649] Box - Pipe - Hammer | final=0.3368 (bm25=6.3368, penalty=-6.0) | missing: hammer, paintbrush
+      #4 [proj_117] Inch - Tub - Sandpaper | final=0.2062 (bm25=6.2062, penalty=-6.0) | missing: sandpaper, paintbrush
+      #5 [proj_877] Concrete - Drill - Stud Finder | final=-0.9708 (bm25=8.0292, penalty=-9.0) | missing: stud finder, hammer, drill
+    Query 4: "pocket hole cabinet" -> 5 match(es)
+      #1 [proj_1050] Backpack - Put - Screwdriver | final=8.8893 (bm25=8.8893, penalty=-0.0) | missing: (none)
+      #2 [proj_143] Dishwasher - Hole - Pipe | final=7.7436 (bm25=7.7436, penalty=-0.0) | missing: (none)
+      #3 [proj_995] Wood - Find - Filler | final=7.1615 (bm25=7.1615, penalty=-0.0) | missing: (none)
+      #4 [proj_725] Tub - Put - Level | final=6.2856 (bm25=6.2856, penalty=-0.0) | missing: (none)
+      #5 [proj_1028] Lights - Put - Ceiling | final=4.1528 (bm25=4.1528, penalty=-0.0) | missing: (none)
+    Query 5: "frame basement wall" -> 5 match(es)
+      #1 [proj_009] Plate - Frame - Bottom | final=9.6351 (bm25=9.6351, penalty=-0.0) | missing: (none)
+      #2 [proj_362] Wall - Floor - Floating | final=7.8882 (bm25=7.8882, penalty=-0.0) | missing: (none)
+      #3 [proj_773] Door - French - Level | final=6.9466 (bm25=6.9466, penalty=-0.0) | missing: (none)
+      #4 [proj_742] Wall - Help - Cavity | final=6.8707 (bm25=6.8707, penalty=-0.0) | missing: (none)
+      #5 [proj_815] Frame - Wall - Catherine | final=6.8016 (bm25=6.8016, penalty=-0.0) | missing: (none)
+    Query 6: "clamp glued boards" -> 5 match(es)
+      #1 [proj_973] Glue - Pieces - Together | final=10.8012 (bm25=10.8012, penalty=-0.0) | missing: (none)
+      #2 [proj_1010] Clamp - Say - Take | final=8.4181 (bm25=11.4181, penalty=-3.0) | missing: clamps
+      #3 [proj_645] Water - Little - Clamps | final=2.5013 (bm25=5.5013, penalty=-3.0) | missing: clamps
+      #4 [proj_577] Little - Bit - Impact Driver | final=-0.1006 (bm25=2.8994, penalty=-3.0) | missing: impact driver
+      #5 [proj_153] Sink - Pipe - Clamps | final=-1.2452 (bm25=4.7548, penalty=-6.0) | missing: clamps, socket wrench
+    Query 7: "install utility hooks" -> 5 match(es)
+      #1 [proj_745] Wires - Black - Four | final=5.3153 (bm25=5.3153, penalty=-0.0) | missing: (none)
+      #2 [proj_744] Switch - Box - Number | final=4.8618 (bm25=4.8618, penalty=-0.0) | missing: (none)
+      #3 [proj_017] Rock - Need - Put | final=4.8231 (bm25=4.8231, penalty=-0.0) | missing: (none)
+      #4 [proj_018] Main - Drain - Level | final=4.8096 (bm25=4.8096, penalty=-0.0) | missing: (none)
+      #5 [proj_807] Put - Computer - Wiring | final=4.7083 (bm25=4.7083, penalty=-0.0) | missing: (none)
+    Query 8: "finish baseboard trim" -> 5 match(es)
+      #1 [proj_709] Carpentry - Today - Custom | final=11.6107 (bm25=11.6107, penalty=-0.0) | missing: (none)
+      #2 [proj_1024] Put - Cindy - Painting | final=9.645 (bm25=9.645, penalty=-0.0) | missing: (none)
+      #3 [proj_595] Attach - Paneling - Baseboard | final=9.3097 (bm25=9.3097, penalty=-0.0) | missing: (none)
+      #4 [proj_1066] Screws - Put - Finish | final=5.8168 (bm25=5.8168, penalty=-0.0) | missing: (none)
+      #5 [proj_951] Primer - Derek - Colors | final=5.6712 (bm25=5.6712, penalty=-0.0) | missing: (none)
+    Query 9: "build planter box" -> 0 match(es)
+    Query 10: "cut plywood panels" -> 5 match(es)
+      #1 [proj_205] Panel - Corner - Drill | final=6.3516 (bm25=9.3516, penalty=-3.0) | missing: drill
+      #2 [proj_595] Attach - Paneling - Baseboard | final=5.3607 (bm25=5.3607, penalty=-0.0) | missing: (none)
+      #3 [proj_725] Tub - Put - Level | final=5.1183 (bm25=5.1183, penalty=-0.0) | missing: (none)
+      #4 [proj_592] Chair - Help - Determine | final=4.5512 (bm25=4.5512, penalty=-0.0) | missing: (none)
+      #5 [proj_594] Around - Attach - Baseboard | final=4.5292 (bm25=4.5292, penalty=-0.0) | missing: (none)
+----------------------------------------------------------------------------------------
+[Tool Selection Group 3/20] sim_user_03_eval
+  Source                    : sim_user_03.json
+  Explicitly Selected Tools : angle grinder, drill
+  Dependency-Added Tools    : clamps, drill bits
+  Effective Tools           : angle grinder, clamps, drill, drill bits
+  Query Data:
+    Query 1: "grout ceramic tile" -> 5 match(es)
+      #1 [proj_209] Shower - Surround - Bead | final=16.1715 (bm25=16.1715, penalty=-0.0) | missing: (none)
+      #2 [proj_249] Flange - Tile - Case | final=12.0877 (bm25=12.0877, penalty=-0.0) | missing: (none)
+      #3 [proj_247] Tile - Find - Center | final=11.1036 (bm25=11.1036, penalty=-0.0) | missing: (none)
+      #4 [proj_979] Show - Head - Hands | final=8.4381 (bm25=8.4381, penalty=-0.0) | missing: (none)
+      #5 [proj_089] Blade - Saw - Saw Blades | final=7.8901 (bm25=10.8901, penalty=-3.0) | missing: saw blades
+    Query 2: "drill anchor holes" -> 5 match(es)
+      #1 [proj_527] Wall - Mounting - Drill | final=12.9881 (bm25=12.9881, penalty=-0.0) | missing: (none)
+      #2 [proj_524] Hole - Rail - Drill | final=11.2384 (bm25=11.2384, penalty=-0.0) | missing: (none)
+      #3 [proj_287] Wall - Back - Drill | final=10.8739 (bm25=10.8739, penalty=-0.0) | missing: (none)
+      #4 [proj_286] Plastic - Lot - Drill Bits | final=10.6818 (bm25=10.6818, penalty=-0.0) | missing: (none)
+      #5 [proj_288] Toggle - Put - Drill | final=9.5543 (bm25=9.5543, penalty=-0.0) | missing: (none)
+    Query 3: "level floor joists" -> 5 match(es)
+      #1 [proj_172] Floor - Joist - Level | final=8.8375 (bm25=11.8375, penalty=-3.0) | missing: level
+      #2 [proj_410] Floor - Structure - Bolt | final=8.0589 (bm25=8.0589, penalty=-0.0) | missing: (none)
+      #3 [proj_533] Strapping - Joist - Drill | final=7.9727 (bm25=7.9727, penalty=-0.0) | missing: (none)
+      #4 [proj_609] Check - Square - Back | final=7.7025 (bm25=7.7025, penalty=-0.0) | missing: (none)
+      #5 [proj_538] Tape - Wire - Hole | final=7.1756 (bm25=7.1756, penalty=-0.0) | missing: (none)
+    Query 4: "build workbench" -> 4 match(es)
+      #1 [proj_284] Walls - Show - House | final=6.8767 (bm25=6.8767, penalty=-0.0) | missing: (none)
+      #2 [proj_1010] Clamp - Say - Take | final=5.4795 (bm25=5.4795, penalty=-0.0) | missing: (none)
+      #3 [proj_029] Stain - Wood - Paintbrush | final=3.3969 (bm25=6.3969, penalty=-3.0) | missing: paintbrush
+      #4 [proj_918] Cut - Circle - Jigsaw | final=-3.5662 (bm25=5.4338, penalty=-9.0) | missing: jigsaw, paint roller, saw blades
+    Query 5: "trim molding corners" -> 5 match(es)
+      #1 [proj_1024] Put - Cindy - Painting | final=8.8775 (bm25=8.8775, penalty=-0.0) | missing: (none)
+      #2 [proj_516] Molding - Press - Corner | final=8.2098 (bm25=8.2098, penalty=-0.0) | missing: (none)
+      #3 [proj_515] Molding - Grab - Adhesive | final=7.5571 (bm25=7.5571, penalty=-0.0) | missing: (none)
+      #4 [proj_1016] Molding - Lot - Let | final=7.2923 (bm25=7.2923, penalty=-0.0) | missing: (none)
+      #5 [proj_1022] Crown - Molding - Glue | final=7.2201 (bm25=7.2201, penalty=-0.0) | missing: (none)
+    Query 6: "cut plywood panels" -> 5 match(es)
+      #1 [proj_205] Panel - Corner - Drill | final=9.3516 (bm25=9.3516, penalty=-0.0) | missing: (none)
+      #2 [proj_954] Back - Gwen - Drill | final=5.7821 (bm25=5.7821, penalty=-0.0) | missing: (none)
+      #3 [proj_595] Attach - Paneling - Baseboard | final=5.3607 (bm25=5.3607, penalty=-0.0) | missing: (none)
+      #4 [proj_947] Patch - Wall - Drill | final=5.2911 (bm25=5.2911, penalty=-0.0) | missing: (none)
+      #5 [proj_852] Board - Measure - Drill | final=4.8627 (bm25=4.8627, penalty=-0.0) | missing: (none)
+    Query 7: "repair wooden chair" -> 3 match(es)
+      #1 [proj_944] Fix - Install - Hands | final=11.1302 (bm25=11.1302, penalty=-0.0) | missing: (none)
+      #2 [proj_290] Tub - Lot - Need | final=5.5354 (bm25=5.5354, penalty=-0.0) | missing: (none)
+      #3 [proj_474] Hood - Wall - Drill Bits | final=-2.5169 (bm25=3.4831, penalty=-6.0) | missing: reciprocating saw, level
+    Query 8: "build planter box" -> 0 match(es)
+    Query 9: "hang drywall studs" -> 5 match(es)
+      #1 [proj_585] Seal - Box - Kind | final=8.7797 (bm25=8.7797, penalty=-0.0) | missing: (none)
+      #2 [proj_832] Adhesive - Drywall - Screw | final=7.4132 (bm25=7.4132, penalty=-0.0) | missing: (none)
+      #3 [proj_038] Back - Forth - Put | final=7.2502 (bm25=7.2502, penalty=-0.0) | missing: (none)
+      #4 [proj_527] Wall - Mounting - Drill | final=7.054 (bm25=7.054, penalty=-0.0) | missing: (none)
+      #5 [proj_365] Floor - Wall - Hammer | final=6.9818 (bm25=9.9818, penalty=-3.0) | missing: hammer
+    Query 10: "sand metal weld" -> 5 match(es)
+      #1 [proj_818] Joint - Compound - Tape | final=7.6082 (bm25=7.6082, penalty=-0.0) | missing: (none)
+      #2 [proj_906] Solder - Center - Pliers | final=4.5518 (bm25=7.5518, penalty=-3.0) | missing: pliers
+      #3 [proj_409] Bit - Drill - Hammer | final=3.4443 (bm25=6.4443, penalty=-3.0) | missing: hammer
+      #4 [proj_877] Concrete - Drill - Stud Finder | final=2.0292 (bm25=8.0292, penalty=-6.0) | missing: stud finder, hammer
+      #5 [proj_649] Box - Pipe - Hammer | final=0.3368 (bm25=6.3368, penalty=-6.0) | missing: hammer, paintbrush
+----------------------------------------------------------------------------------------
+[Tool Selection Group 4/20] sim_user_04_eval
+  Source                    : sim_user_04.json
+  Explicitly Selected Tools : tiling trowel, level, drill
+  Dependency-Added Tools    : drill bits
+  Effective Tools           : tiling trowel, level, drill, drill bits
+  Query Data:
+    Query 1: "tile backsplash wall" -> 5 match(es)
+      #1 [proj_546] Silicone - Stone - Clear | final=8.6329 (bm25=8.6329, penalty=-0.0) | missing: (none)
+      #2 [proj_512] Tile - Tiles - Full | final=5.6268 (bm25=5.6268, penalty=-0.0) | missing: (none)
+      #3 [proj_295] Cut - Tile - Tub | final=5.1214 (bm25=5.1214, penalty=-0.0) | missing: (none)
+      #4 [proj_518] Center - Room - Lines | final=4.6175 (bm25=4.6175, penalty=-0.0) | missing: (none)
+      #5 [proj_209] Shower - Surround - Bead | final=4.6119 (bm25=4.6119, penalty=-0.0) | missing: (none)
+    Query 2: "cut framing lumber" -> 5 match(es)
+      #1 [proj_009] Plate - Frame - Bottom | final=9.1461 (bm25=9.1461, penalty=-0.0) | missing: (none)
+      #2 [proj_829] Drywall - Construction - Nail | final=8.9009 (bm25=8.9009, penalty=-0.0) | missing: (none)
+      #3 [proj_915] Drywall - Wall - Adhesive | final=6.1754 (bm25=6.1754, penalty=-0.0) | missing: (none)
+      #4 [proj_367] Framing - Wall - Help | final=5.8891 (bm25=5.8891, penalty=-0.0) | missing: (none)
+      #5 [proj_291] Tub - Level - Wood | final=4.3567 (bm25=4.3567, penalty=-0.0) | missing: (none)
+    Query 3: "build garage shelving" -> 2 match(es)
+      #1 [proj_954] Back - Gwen - Drill | final=9.2312 (bm25=9.2312, penalty=-0.0) | missing: (none)
+      #2 [proj_930] Shelves - Put - Utility Knife | final=-10.7483 (bm25=10.2517, penalty=-21.0) | missing: utility knife, circular saw, putty knife, saw blades, miter saw, nail gun, pry bar
+    Query 4: "install utility hooks" -> 5 match(es)
+      #1 [proj_745] Wires - Black - Four | final=5.3153 (bm25=5.3153, penalty=-0.0) | missing: (none)
+      #2 [proj_744] Switch - Box - Number | final=4.8618 (bm25=4.8618, penalty=-0.0) | missing: (none)
+      #3 [proj_017] Rock - Need - Put | final=4.8231 (bm25=4.8231, penalty=-0.0) | missing: (none)
+      #4 [proj_018] Main - Drain - Level | final=4.8096 (bm25=4.8096, penalty=-0.0) | missing: (none)
+      #5 [proj_807] Put - Computer - Wiring | final=4.7083 (bm25=4.7083, penalty=-0.0) | missing: (none)
+    Query 5: "install cabinet hinges" -> 5 match(es)
+      #1 [proj_958] Children - Goes - Precaution | final=8.0217 (bm25=8.0217, penalty=-0.0) | missing: (none)
+      #2 [proj_799] Nice - Glass - Door | final=7.6875 (bm25=7.6875, penalty=-0.0) | missing: (none)
+      #3 [proj_391] Door - Show - Drill | final=7.3831 (bm25=7.3831, penalty=-0.0) | missing: (none)
+      #4 [proj_788] Put - Hinges - Screw | final=7.1875 (bm25=7.1875, penalty=-0.0) | missing: (none)
+      #5 [proj_775] Take - Side - Shorter | final=6.9212 (bm25=6.9212, penalty=-0.0) | missing: (none)
+    Query 6: "plumbing pipe repair" -> 5 match(es)
+      #1 [proj_292] Pipe - Drain - Done | final=7.5414 (bm25=7.5414, penalty=-0.0) | missing: (none)
+      #2 [proj_264] Coming - Today - Video | final=6.8919 (bm25=6.8919, penalty=-0.0) | missing: (none)
+      #3 [proj_017] Rock - Need - Put | final=6.2655 (bm25=6.2655, penalty=-0.0) | missing: (none)
+      #4 [proj_620] Plumbing - Run - Directions | final=6.2534 (bm25=6.2534, penalty=-0.0) | missing: (none)
+      #5 [proj_647] Pipe - Vent - Tie | final=6.236 (bm25=6.236, penalty=-0.0) | missing: (none)
+    Query 7: "level floor joists" -> 5 match(es)
+      #1 [proj_172] Floor - Joist - Level | final=11.8375 (bm25=11.8375, penalty=-0.0) | missing: (none)
+      #2 [proj_874] Ceiling - Drop - Level | final=8.7298 (bm25=8.7298, penalty=-0.0) | missing: (none)
+      #3 [proj_410] Floor - Structure - Bolt | final=8.0589 (bm25=8.0589, penalty=-0.0) | missing: (none)
+      #4 [proj_533] Strapping - Joist - Drill | final=7.9727 (bm25=7.9727, penalty=-0.0) | missing: (none)
+      #5 [proj_609] Check - Square - Back | final=7.7025 (bm25=7.7025, penalty=-0.0) | missing: (none)
+    Query 8: "install shelf bracket" -> 5 match(es)
+      #1 [proj_014] Stud - First - Bracket | final=13.7635 (bm25=13.7635, penalty=-0.0) | missing: (none)
+      #2 [proj_529] Shelf - Pre - Drilled | final=13.2701 (bm25=13.2701, penalty=-0.0) | missing: (none)
+      #3 [proj_288] Toggle - Put - Drill | final=12.8091 (bm25=12.8091, penalty=-0.0) | missing: (none)
+      #4 [proj_526] Lot - Wall - Drill | final=11.2818 (bm25=11.2818, penalty=-0.0) | missing: (none)
+      #5 [proj_012] Need - Fold - Stud Finder | final=8.4347 (bm25=11.4347, penalty=-3.0) | missing: stud finder
+    Query 9: "grout ceramic tile" -> 5 match(es)
+      #1 [proj_209] Shower - Surround - Bead | final=16.1715 (bm25=16.1715, penalty=-0.0) | missing: (none)
+      #2 [proj_249] Flange - Tile - Case | final=12.0877 (bm25=12.0877, penalty=-0.0) | missing: (none)
+      #3 [proj_247] Tile - Find - Center | final=11.1036 (bm25=11.1036, penalty=-0.0) | missing: (none)
+      #4 [proj_134] Silicone - Tub - Level | final=8.6661 (bm25=8.6661, penalty=-0.0) | missing: (none)
+      #5 [proj_979] Show - Head - Hands | final=8.4381 (bm25=8.4381, penalty=-0.0) | missing: (none)
+    Query 10: "water heater maintenance" -> 5 match(es)
+      #1 [proj_740] House - Turn - Check | final=5.7644 (bm25=5.7644, penalty=-0.0) | missing: (none)
+      #2 [proj_1035] Toilet - Different - Water | final=5.7392 (bm25=5.7392, penalty=-0.0) | missing: (none)
+      #3 [proj_730] Kind - Camera - Bit | final=4.0933 (bm25=4.0933, penalty=-0.0) | missing: (none)
+      #4 [proj_1039] Water - Gaskets - Socket Wrench | final=3.8647 (bm25=6.8647, penalty=-3.0) | missing: socket wrench
+      #5 [proj_136] Little - Take - Paint Roller | final=1.884 (bm25=4.884, penalty=-3.0) | missing: paint roller
+----------------------------------------------------------------------------------------
+[Tool Selection Group 5/20] sim_user_05_eval
+  Source                    : sim_user_05.json
+  Explicitly Selected Tools : circular saw, stud finder, level
+  Dependency-Added Tools    : saw blades
+  Effective Tools           : circular saw, saw blades, stud finder, level
+  Query Data:
+    Query 1: "cut framing lumber" -> 5 match(es)
+      #1 [proj_009] Plate - Frame - Bottom | final=9.1461 (bm25=9.1461, penalty=-0.0) | missing: (none)
+      #2 [proj_829] Drywall - Construction - Nail | final=8.9009 (bm25=8.9009, penalty=-0.0) | missing: (none)
+      #3 [proj_043] Blade - Circular - Circular Saw | final=7.9742 (bm25=7.9742, penalty=-0.0) | missing: (none)
+      #4 [proj_915] Drywall - Wall - Adhesive | final=6.1754 (bm25=6.1754, penalty=-0.0) | missing: (none)
+      #5 [proj_367] Framing - Wall - Help | final=5.8891 (bm25=5.8891, penalty=-0.0) | missing: (none)
+    Query 2: "finish baseboard trim" -> 5 match(es)
+      #1 [proj_709] Carpentry - Today - Custom | final=11.6107 (bm25=11.6107, penalty=-0.0) | missing: (none)
+      #2 [proj_1024] Put - Cindy - Painting | final=9.645 (bm25=9.645, penalty=-0.0) | missing: (none)
+      #3 [proj_595] Attach - Paneling - Baseboard | final=9.3097 (bm25=9.3097, penalty=-0.0) | missing: (none)
+      #4 [proj_1066] Screws - Put - Finish | final=5.8168 (bm25=5.8168, penalty=-0.0) | missing: (none)
+      #5 [proj_951] Primer - Derek - Colors | final=5.6712 (bm25=5.6712, penalty=-0.0) | missing: (none)
+    Query 3: "mount tv wall" -> 5 match(es)
+      #1 [proj_1005] Remote - First - Home | final=12.183 (bm25=12.183, penalty=-0.0) | missing: (none)
+      #2 [proj_1006] Wall - Next - Socket Wrench | final=9.6783 (bm25=12.6783, penalty=-3.0) | missing: socket wrench
+      #3 [proj_033] Center - Mark - Point | final=7.3558 (bm25=7.3558, penalty=-0.0) | missing: (none)
+      #4 [proj_237] Quarter - Surface - Saw Blades | final=5.2035 (bm25=5.2035, penalty=-0.0) | missing: (none)
+      #5 [proj_095] Line - Valve - Body | final=5.0608 (bm25=5.0608, penalty=-0.0) | missing: (none)
+    Query 4: "plumbing pipe repair" -> 5 match(es)
+      #1 [proj_292] Pipe - Drain - Done | final=7.5414 (bm25=7.5414, penalty=-0.0) | missing: (none)
+      #2 [proj_264] Coming - Today - Video | final=6.8919 (bm25=6.8919, penalty=-0.0) | missing: (none)
+      #3 [proj_017] Rock - Need - Put | final=6.2655 (bm25=6.2655, penalty=-0.0) | missing: (none)
+      #4 [proj_620] Plumbing - Run - Directions | final=6.2534 (bm25=6.2534, penalty=-0.0) | missing: (none)
+      #5 [proj_647] Pipe - Vent - Tie | final=6.236 (bm25=6.236, penalty=-0.0) | missing: (none)
+    Query 5: "clamp glued boards" -> 5 match(es)
+      #1 [proj_973] Glue - Pieces - Together | final=10.8012 (bm25=10.8012, penalty=-0.0) | missing: (none)
+      #2 [proj_1010] Clamp - Say - Take | final=8.4181 (bm25=11.4181, penalty=-3.0) | missing: clamps
+      #3 [proj_645] Water - Little - Clamps | final=2.5013 (bm25=5.5013, penalty=-3.0) | missing: clamps
+      #4 [proj_577] Little - Bit - Impact Driver | final=-0.1006 (bm25=2.8994, penalty=-3.0) | missing: impact driver
+      #5 [proj_153] Sink - Pipe - Clamps | final=-1.2452 (bm25=4.7548, penalty=-6.0) | missing: clamps, socket wrench
+    Query 6: "install cabinet hinges" -> 5 match(es)
+      #1 [proj_958] Children - Goes - Precaution | final=8.0217 (bm25=8.0217, penalty=-0.0) | missing: (none)
+      #2 [proj_799] Nice - Glass - Door | final=7.6875 (bm25=7.6875, penalty=-0.0) | missing: (none)
+      #3 [proj_788] Put - Hinges - Screw | final=7.1875 (bm25=7.1875, penalty=-0.0) | missing: (none)
+      #4 [proj_775] Take - Side - Shorter | final=6.9212 (bm25=6.9212, penalty=-0.0) | missing: (none)
+      #5 [proj_655] Little - Caulking - Gap | final=6.6576 (bm25=6.6576, penalty=-0.0) | missing: (none)
+    Query 7: "drill anchor holes" -> 5 match(es)
+      #1 [proj_527] Wall - Mounting - Drill | final=9.9881 (bm25=12.9881, penalty=-3.0) | missing: drill
+      #2 [proj_528] Screw - Back - Snug | final=8.6412 (bm25=8.6412, penalty=-0.0) | missing: (none)
+      #3 [proj_524] Hole - Rail - Drill | final=8.2384 (bm25=11.2384, penalty=-3.0) | missing: drill
+      #4 [proj_287] Wall - Back - Drill | final=7.8739 (bm25=10.8739, penalty=-3.0) | missing: drill
+      #5 [proj_529] Shelf - Pre - Drilled | final=7.8062 (bm25=7.8062, penalty=-0.0) | missing: (none)
+    Query 8: "sand metal weld" -> 5 match(es)
+      #1 [proj_818] Joint - Compound - Tape | final=7.6082 (bm25=7.6082, penalty=-0.0) | missing: (none)
+      #2 [proj_906] Solder - Center - Pliers | final=4.5518 (bm25=7.5518, penalty=-3.0) | missing: pliers
+      #3 [proj_877] Concrete - Drill - Stud Finder | final=2.0292 (bm25=8.0292, penalty=-6.0) | missing: hammer, drill
+      #4 [proj_649] Box - Pipe - Hammer | final=0.3368 (bm25=6.3368, penalty=-6.0) | missing: hammer, paintbrush
+      #5 [proj_117] Inch - Tub - Sandpaper | final=0.2062 (bm25=6.2062, penalty=-6.0) | missing: sandpaper, paintbrush
+    Query 9: "install utility hooks" -> 5 match(es)
+      #1 [proj_745] Wires - Black - Four | final=5.3153 (bm25=5.3153, penalty=-0.0) | missing: (none)
+      #2 [proj_744] Switch - Box - Number | final=4.8618 (bm25=4.8618, penalty=-0.0) | missing: (none)
+      #3 [proj_017] Rock - Need - Put | final=4.8231 (bm25=4.8231, penalty=-0.0) | missing: (none)
+      #4 [proj_018] Main - Drain - Level | final=4.8096 (bm25=4.8096, penalty=-0.0) | missing: (none)
+      #5 [proj_807] Put - Computer - Wiring | final=4.7083 (bm25=4.7083, penalty=-0.0) | missing: (none)
+    Query 10: "install shelf bracket" -> 5 match(es)
+      #1 [proj_014] Stud - First - Bracket | final=13.7635 (bm25=13.7635, penalty=-0.0) | missing: (none)
+      #2 [proj_529] Shelf - Pre - Drilled | final=13.2701 (bm25=13.2701, penalty=-0.0) | missing: (none)
+      #3 [proj_012] Need - Fold - Stud Finder | final=11.4347 (bm25=11.4347, penalty=-0.0) | missing: (none)
+      #4 [proj_288] Toggle - Put - Drill | final=9.8091 (bm25=12.8091, penalty=-3.0) | missing: drill
+      #5 [proj_526] Lot - Wall - Drill | final=8.2818 (bm25=11.2818, penalty=-3.0) | missing: drill
+----------------------------------------------------------------------------------------
+[Tool Selection Group 6/20] sim_user_06_eval
+  Source                    : sim_user_06.json
+  Explicitly Selected Tools : angle grinder, drill
+  Dependency-Added Tools    : clamps, drill bits
+  Effective Tools           : angle grinder, clamps, drill, drill bits
+  Query Data:
+    Query 1: "install utility hooks" -> 5 match(es)
+      #1 [proj_745] Wires - Black - Four | final=5.3153 (bm25=5.3153, penalty=-0.0) | missing: (none)
+      #2 [proj_744] Switch - Box - Number | final=4.8618 (bm25=4.8618, penalty=-0.0) | missing: (none)
+      #3 [proj_017] Rock - Need - Put | final=4.8231 (bm25=4.8231, penalty=-0.0) | missing: (none)
+      #4 [proj_807] Put - Computer - Wiring | final=4.7083 (bm25=4.7083, penalty=-0.0) | missing: (none)
+      #5 [proj_653] Wire - Run - Back | final=4.6354 (bm25=4.6354, penalty=-0.0) | missing: (none)
+    Query 2: "mount tv wall" -> 5 match(es)
+      #1 [proj_1005] Remote - First - Home | final=12.183 (bm25=12.183, penalty=-0.0) | missing: (none)
+      #2 [proj_1006] Wall - Next - Socket Wrench | final=9.6783 (bm25=12.6783, penalty=-3.0) | missing: socket wrench
+      #3 [proj_033] Center - Mark - Point | final=7.3558 (bm25=7.3558, penalty=-0.0) | missing: (none)
+      #4 [proj_527] Wall - Mounting - Drill | final=6.129 (bm25=6.129, penalty=-0.0) | missing: (none)
+      #5 [proj_095] Line - Valve - Body | final=5.0608 (bm25=5.0608, penalty=-0.0) | missing: (none)
+    Query 3: "cut framing lumber" -> 5 match(es)
+      #1 [proj_009] Plate - Frame - Bottom | final=9.1461 (bm25=9.1461, penalty=-0.0) | missing: (none)
+      #2 [proj_829] Drywall - Construction - Nail | final=8.9009 (bm25=8.9009, penalty=-0.0) | missing: (none)
+      #3 [proj_915] Drywall - Wall - Adhesive | final=6.1754 (bm25=6.1754, penalty=-0.0) | missing: (none)
+      #4 [proj_367] Framing - Wall - Help | final=5.8891 (bm25=5.8891, penalty=-0.0) | missing: (none)
+      #5 [proj_295] Cut - Tile - Tub | final=4.2593 (bm25=4.2593, penalty=-0.0) | missing: (none)
+    Query 4: "pocket hole cabinet" -> 5 match(es)
+      #1 [proj_143] Dishwasher - Hole - Pipe | final=7.7436 (bm25=7.7436, penalty=-0.0) | missing: (none)
+      #2 [proj_995] Wood - Find - Filler | final=7.1615 (bm25=7.1615, penalty=-0.0) | missing: (none)
+      #3 [proj_1050] Backpack - Put - Screwdriver | final=5.8893 (bm25=8.8893, penalty=-3.0) | missing: screwdriver
+      #4 [proj_632] Pipe - Water - Drill | final=4.6476 (bm25=4.6476, penalty=-0.0) | missing: (none)
+      #5 [proj_1007] Wall - Speaker - Drill | final=4.5692 (bm25=4.5692, penalty=-0.0) | missing: (none)
+    Query 5: "tile backsplash wall" -> 5 match(es)
+      #1 [proj_546] Silicone - Stone - Clear | final=8.6329 (bm25=8.6329, penalty=-0.0) | missing: (none)
+      #2 [proj_512] Tile - Tiles - Full | final=5.6268 (bm25=5.6268, penalty=-0.0) | missing: (none)
+      #3 [proj_295] Cut - Tile - Tub | final=5.1214 (bm25=5.1214, penalty=-0.0) | missing: (none)
+      #4 [proj_518] Center - Room - Lines | final=4.6175 (bm25=4.6175, penalty=-0.0) | missing: (none)
+      #5 [proj_209] Shower - Surround - Bead | final=4.6119 (bm25=4.6119, penalty=-0.0) | missing: (none)
+    Query 6: "build garage shelving" -> 2 match(es)
+      #1 [proj_954] Back - Gwen - Drill | final=9.2312 (bm25=9.2312, penalty=-0.0) | missing: (none)
+      #2 [proj_930] Shelves - Put - Utility Knife | final=-10.7483 (bm25=10.2517, penalty=-21.0) | missing: utility knife, circular saw, putty knife, saw blades, miter saw, nail gun, pry bar
+    Query 7: "level floor joists" -> 5 match(es)
+      #1 [proj_172] Floor - Joist - Level | final=8.8375 (bm25=11.8375, penalty=-3.0) | missing: level
+      #2 [proj_410] Floor - Structure - Bolt | final=8.0589 (bm25=8.0589, penalty=-0.0) | missing: (none)
+      #3 [proj_533] Strapping - Joist - Drill | final=7.9727 (bm25=7.9727, penalty=-0.0) | missing: (none)
+      #4 [proj_609] Check - Square - Back | final=7.7025 (bm25=7.7025, penalty=-0.0) | missing: (none)
+      #5 [proj_538] Tape - Wire - Hole | final=7.1756 (bm25=7.1756, penalty=-0.0) | missing: (none)
+    Query 8: "grout ceramic tile" -> 5 match(es)
+      #1 [proj_209] Shower - Surround - Bead | final=16.1715 (bm25=16.1715, penalty=-0.0) | missing: (none)
+      #2 [proj_249] Flange - Tile - Case | final=12.0877 (bm25=12.0877, penalty=-0.0) | missing: (none)
+      #3 [proj_247] Tile - Find - Center | final=11.1036 (bm25=11.1036, penalty=-0.0) | missing: (none)
+      #4 [proj_979] Show - Head - Hands | final=8.4381 (bm25=8.4381, penalty=-0.0) | missing: (none)
+      #5 [proj_089] Blade - Saw - Saw Blades | final=7.8901 (bm25=10.8901, penalty=-3.0) | missing: saw blades
+    Query 9: "install cabinet hinges" -> 5 match(es)
+      #1 [proj_958] Children - Goes - Precaution | final=8.0217 (bm25=8.0217, penalty=-0.0) | missing: (none)
+      #2 [proj_799] Nice - Glass - Door | final=7.6875 (bm25=7.6875, penalty=-0.0) | missing: (none)
+      #3 [proj_391] Door - Show - Drill | final=7.3831 (bm25=7.3831, penalty=-0.0) | missing: (none)
+      #4 [proj_788] Put - Hinges - Screw | final=7.1875 (bm25=7.1875, penalty=-0.0) | missing: (none)
+      #5 [proj_775] Take - Side - Shorter | final=6.9212 (bm25=6.9212, penalty=-0.0) | missing: (none)
+    Query 10: "trim molding corners" -> 5 match(es)
+      #1 [proj_1024] Put - Cindy - Painting | final=8.8775 (bm25=8.8775, penalty=-0.0) | missing: (none)
+      #2 [proj_516] Molding - Press - Corner | final=8.2098 (bm25=8.2098, penalty=-0.0) | missing: (none)
+      #3 [proj_515] Molding - Grab - Adhesive | final=7.5571 (bm25=7.5571, penalty=-0.0) | missing: (none)
+      #4 [proj_1016] Molding - Lot - Let | final=7.2923 (bm25=7.2923, penalty=-0.0) | missing: (none)
+      #5 [proj_1022] Crown - Molding - Glue | final=7.2201 (bm25=7.2201, penalty=-0.0) | missing: (none)
+----------------------------------------------------------------------------------------
+[Tool Selection Group 7/20] sim_user_07_eval
+  Source                    : sim_user_07.json
+  Explicitly Selected Tools : tiling trowel, level, drill
+  Dependency-Added Tools    : drill bits
+  Effective Tools           : tiling trowel, level, drill, drill bits
+  Query Data:
+    Query 1: "install cabinet hinges" -> 5 match(es)
+      #1 [proj_958] Children - Goes - Precaution | final=8.0217 (bm25=8.0217, penalty=-0.0) | missing: (none)
+      #2 [proj_799] Nice - Glass - Door | final=7.6875 (bm25=7.6875, penalty=-0.0) | missing: (none)
+      #3 [proj_391] Door - Show - Drill | final=7.3831 (bm25=7.3831, penalty=-0.0) | missing: (none)
+      #4 [proj_788] Put - Hinges - Screw | final=7.1875 (bm25=7.1875, penalty=-0.0) | missing: (none)
+      #5 [proj_775] Take - Side - Shorter | final=6.9212 (bm25=6.9212, penalty=-0.0) | missing: (none)
+    Query 2: "sand metal weld" -> 5 match(es)
+      #1 [proj_818] Joint - Compound - Tape | final=7.6082 (bm25=7.6082, penalty=-0.0) | missing: (none)
+      #2 [proj_906] Solder - Center - Pliers | final=4.5518 (bm25=7.5518, penalty=-3.0) | missing: pliers
+      #3 [proj_409] Bit - Drill - Hammer | final=3.4443 (bm25=6.4443, penalty=-3.0) | missing: hammer
+      #4 [proj_877] Concrete - Drill - Stud Finder | final=2.0292 (bm25=8.0292, penalty=-6.0) | missing: stud finder, hammer
+      #5 [proj_649] Box - Pipe - Hammer | final=0.3368 (bm25=6.3368, penalty=-6.0) | missing: hammer, paintbrush
+    Query 3: "water heater maintenance" -> 5 match(es)
+      #1 [proj_740] House - Turn - Check | final=5.7644 (bm25=5.7644, penalty=-0.0) | missing: (none)
+      #2 [proj_1035] Toilet - Different - Water | final=5.7392 (bm25=5.7392, penalty=-0.0) | missing: (none)
+      #3 [proj_730] Kind - Camera - Bit | final=4.0933 (bm25=4.0933, penalty=-0.0) | missing: (none)
+      #4 [proj_1039] Water - Gaskets - Socket Wrench | final=3.8647 (bm25=6.8647, penalty=-3.0) | missing: socket wrench
+      #5 [proj_136] Little - Take - Paint Roller | final=1.884 (bm25=4.884, penalty=-3.0) | missing: paint roller
+    Query 4: "level floor joists" -> 5 match(es)
+      #1 [proj_172] Floor - Joist - Level | final=11.8375 (bm25=11.8375, penalty=-0.0) | missing: (none)
+      #2 [proj_874] Ceiling - Drop - Level | final=8.7298 (bm25=8.7298, penalty=-0.0) | missing: (none)
+      #3 [proj_410] Floor - Structure - Bolt | final=8.0589 (bm25=8.0589, penalty=-0.0) | missing: (none)
+      #4 [proj_533] Strapping - Joist - Drill | final=7.9727 (bm25=7.9727, penalty=-0.0) | missing: (none)
+      #5 [proj_609] Check - Square - Back | final=7.7025 (bm25=7.7025, penalty=-0.0) | missing: (none)
+    Query 5: "plumbing pipe repair" -> 5 match(es)
+      #1 [proj_292] Pipe - Drain - Done | final=7.5414 (bm25=7.5414, penalty=-0.0) | missing: (none)
+      #2 [proj_264] Coming - Today - Video | final=6.8919 (bm25=6.8919, penalty=-0.0) | missing: (none)
+      #3 [proj_017] Rock - Need - Put | final=6.2655 (bm25=6.2655, penalty=-0.0) | missing: (none)
+      #4 [proj_620] Plumbing - Run - Directions | final=6.2534 (bm25=6.2534, penalty=-0.0) | missing: (none)
+      #5 [proj_647] Pipe - Vent - Tie | final=6.236 (bm25=6.236, penalty=-0.0) | missing: (none)
+    Query 6: "cut framing lumber" -> 5 match(es)
+      #1 [proj_009] Plate - Frame - Bottom | final=9.1461 (bm25=9.1461, penalty=-0.0) | missing: (none)
+      #2 [proj_829] Drywall - Construction - Nail | final=8.9009 (bm25=8.9009, penalty=-0.0) | missing: (none)
+      #3 [proj_915] Drywall - Wall - Adhesive | final=6.1754 (bm25=6.1754, penalty=-0.0) | missing: (none)
+      #4 [proj_367] Framing - Wall - Help | final=5.8891 (bm25=5.8891, penalty=-0.0) | missing: (none)
+      #5 [proj_291] Tub - Level - Wood | final=4.3567 (bm25=4.3567, penalty=-0.0) | missing: (none)
+    Query 7: "trim molding corners" -> 5 match(es)
+      #1 [proj_1024] Put - Cindy - Painting | final=8.8775 (bm25=8.8775, penalty=-0.0) | missing: (none)
+      #2 [proj_516] Molding - Press - Corner | final=8.2098 (bm25=8.2098, penalty=-0.0) | missing: (none)
+      #3 [proj_515] Molding - Grab - Adhesive | final=7.5571 (bm25=7.5571, penalty=-0.0) | missing: (none)
+      #4 [proj_1016] Molding - Lot - Let | final=7.2923 (bm25=7.2923, penalty=-0.0) | missing: (none)
+      #5 [proj_1022] Crown - Molding - Glue | final=7.2201 (bm25=7.2201, penalty=-0.0) | missing: (none)
+    Query 8: "finish baseboard trim" -> 5 match(es)
+      #1 [proj_709] Carpentry - Today - Custom | final=11.6107 (bm25=11.6107, penalty=-0.0) | missing: (none)
+      #2 [proj_1024] Put - Cindy - Painting | final=9.645 (bm25=9.645, penalty=-0.0) | missing: (none)
+      #3 [proj_595] Attach - Paneling - Baseboard | final=9.3097 (bm25=9.3097, penalty=-0.0) | missing: (none)
+      #4 [proj_1066] Screws - Put - Finish | final=5.8168 (bm25=5.8168, penalty=-0.0) | missing: (none)
+      #5 [proj_951] Primer - Derek - Colors | final=5.6712 (bm25=5.6712, penalty=-0.0) | missing: (none)
+    Query 9: "pocket hole cabinet" -> 5 match(es)
+      #1 [proj_143] Dishwasher - Hole - Pipe | final=7.7436 (bm25=7.7436, penalty=-0.0) | missing: (none)
+      #2 [proj_995] Wood - Find - Filler | final=7.1615 (bm25=7.1615, penalty=-0.0) | missing: (none)
+      #3 [proj_725] Tub - Put - Level | final=6.2856 (bm25=6.2856, penalty=-0.0) | missing: (none)
+      #4 [proj_1050] Backpack - Put - Screwdriver | final=5.8893 (bm25=8.8893, penalty=-3.0) | missing: screwdriver
+      #5 [proj_632] Pipe - Water - Drill | final=4.6476 (bm25=4.6476, penalty=-0.0) | missing: (none)
+    Query 10: "drill anchor holes" -> 5 match(es)
+      #1 [proj_527] Wall - Mounting - Drill | final=12.9881 (bm25=12.9881, penalty=-0.0) | missing: (none)
+      #2 [proj_524] Hole - Rail - Drill | final=11.2384 (bm25=11.2384, penalty=-0.0) | missing: (none)
+      #3 [proj_287] Wall - Back - Drill | final=10.8739 (bm25=10.8739, penalty=-0.0) | missing: (none)
+      #4 [proj_286] Plastic - Lot - Drill Bits | final=10.6818 (bm25=10.6818, penalty=-0.0) | missing: (none)
+      #5 [proj_288] Toggle - Put - Drill | final=9.5543 (bm25=9.5543, penalty=-0.0) | missing: (none)
+----------------------------------------------------------------------------------------
+[Tool Selection Group 8/20] sim_user_08_eval
+  Source                    : sim_user_08.json
+  Explicitly Selected Tools : pneumatic nailer, clamps
+  Dependency-Added Tools    : air compressor
+  Effective Tools           : pneumatic nailer, air compressor, clamps
+  Query Data:
+    Query 1: "build garage shelving" -> 2 match(es)
+      #1 [proj_954] Back - Gwen - Drill | final=6.2312 (bm25=9.2312, penalty=-3.0) | missing: drill
+      #2 [proj_930] Shelves - Put - Utility Knife | final=-10.7483 (bm25=10.2517, penalty=-21.0) | missing: utility knife, circular saw, putty knife, saw blades, miter saw, nail gun, pry bar
+    Query 2: "level floor joists" -> 5 match(es)
+      #1 [proj_172] Floor - Joist - Level | final=8.8375 (bm25=11.8375, penalty=-3.0) | missing: level
+      #2 [proj_410] Floor - Structure - Bolt | final=8.0589 (bm25=8.0589, penalty=-0.0) | missing: (none)
+      #3 [proj_609] Check - Square - Back | final=7.7025 (bm25=7.7025, penalty=-0.0) | missing: (none)
+      #4 [proj_538] Tape - Wire - Hole | final=7.1756 (bm25=7.1756, penalty=-0.0) | missing: (none)
+      #5 [proj_596] Ceiling - Take - Restaurant | final=6.8893 (bm25=6.8893, penalty=-0.0) | missing: (none)
+    Query 3: "plumbing pipe repair" -> 5 match(es)
+      #1 [proj_292] Pipe - Drain - Done | final=7.5414 (bm25=7.5414, penalty=-0.0) | missing: (none)
+      #2 [proj_264] Coming - Today - Video | final=6.8919 (bm25=6.8919, penalty=-0.0) | missing: (none)
+      #3 [proj_466] Pipe - Little - Clamps | final=6.7486 (bm25=6.7486, penalty=-0.0) | missing: (none)
+      #4 [proj_645] Water - Little - Clamps | final=6.5806 (bm25=6.5806, penalty=-0.0) | missing: (none)
+      #5 [proj_017] Rock - Need - Put | final=6.2655 (bm25=6.2655, penalty=-0.0) | missing: (none)
+    Query 4: "finish baseboard trim" -> 5 match(es)
+      #1 [proj_709] Carpentry - Today - Custom | final=11.6107 (bm25=11.6107, penalty=-0.0) | missing: (none)
+      #2 [proj_1024] Put - Cindy - Painting | final=9.645 (bm25=9.645, penalty=-0.0) | missing: (none)
+      #3 [proj_595] Attach - Paneling - Baseboard | final=9.3097 (bm25=9.3097, penalty=-0.0) | missing: (none)
+      #4 [proj_1066] Screws - Put - Finish | final=5.8168 (bm25=5.8168, penalty=-0.0) | missing: (none)
+      #5 [proj_951] Primer - Derek - Colors | final=5.6712 (bm25=5.6712, penalty=-0.0) | missing: (none)
+    Query 5: "pocket hole cabinet" -> 5 match(es)
+      #1 [proj_143] Dishwasher - Hole - Pipe | final=7.7436 (bm25=7.7436, penalty=-0.0) | missing: (none)
+      #2 [proj_995] Wood - Find - Filler | final=7.1615 (bm25=7.1615, penalty=-0.0) | missing: (none)
+      #3 [proj_1050] Backpack - Put - Screwdriver | final=5.8893 (bm25=8.8893, penalty=-3.0) | missing: screwdriver
+      #4 [proj_1028] Lights - Put - Ceiling | final=4.1528 (bm25=4.1528, penalty=-0.0) | missing: (none)
+      #5 [proj_138] Fan - Hood - Screws | final=3.8538 (bm25=3.8538, penalty=-0.0) | missing: (none)
+    Query 6: "repair wooden chair" -> 3 match(es)
+      #1 [proj_944] Fix - Install - Hands | final=11.1302 (bm25=11.1302, penalty=-0.0) | missing: (none)
+      #2 [proj_290] Tub - Lot - Need | final=5.5354 (bm25=5.5354, penalty=-0.0) | missing: (none)
+      #3 [proj_474] Hood - Wall - Drill Bits | final=-11.5169 (bm25=3.4831, penalty=-15.0) | missing: drill bits, angle grinder, reciprocating saw, drill, level
+    Query 7: "install shelf bracket" -> 5 match(es)
+      #1 [proj_014] Stud - First - Bracket | final=13.7635 (bm25=13.7635, penalty=-0.0) | missing: (none)
+      #2 [proj_529] Shelf - Pre - Drilled | final=13.2701 (bm25=13.2701, penalty=-0.0) | missing: (none)
+      #3 [proj_288] Toggle - Put - Drill | final=9.8091 (bm25=12.8091, penalty=-3.0) | missing: drill
+      #4 [proj_012] Need - Fold - Stud Finder | final=8.4347 (bm25=11.4347, penalty=-3.0) | missing: stud finder
+      #5 [proj_526] Lot - Wall - Drill | final=8.2818 (bm25=11.2818, penalty=-3.0) | missing: drill
+    Query 8: "build planter box" -> 0 match(es)
+    Query 9: "drill anchor holes" -> 5 match(es)
+      #1 [proj_527] Wall - Mounting - Drill | final=9.9881 (bm25=12.9881, penalty=-3.0) | missing: drill
+      #2 [proj_528] Screw - Back - Snug | final=8.6412 (bm25=8.6412, penalty=-0.0) | missing: (none)
+      #3 [proj_524] Hole - Rail - Drill | final=8.2384 (bm25=11.2384, penalty=-3.0) | missing: drill
+      #4 [proj_287] Wall - Back - Drill | final=7.8739 (bm25=10.8739, penalty=-3.0) | missing: drill
+      #5 [proj_529] Shelf - Pre - Drilled | final=7.8062 (bm25=7.8062, penalty=-0.0) | missing: (none)
+    Query 10: "clamp glued boards" -> 5 match(es)
+      #1 [proj_1010] Clamp - Say - Take | final=11.4181 (bm25=11.4181, penalty=-0.0) | missing: (none)
+      #2 [proj_973] Glue - Pieces - Together | final=10.8012 (bm25=10.8012, penalty=-0.0) | missing: (none)
+      #3 [proj_645] Water - Little - Clamps | final=5.5013 (bm25=5.5013, penalty=-0.0) | missing: (none)
+      #4 [proj_577] Little - Bit - Impact Driver | final=-0.1006 (bm25=2.8994, penalty=-3.0) | missing: impact driver
+      #5 [proj_153] Sink - Pipe - Clamps | final=-1.2452 (bm25=4.7548, penalty=-6.0) | missing: socket wrench, level
+----------------------------------------------------------------------------------------
+[Tool Selection Group 9/20] sim_user_09_eval
+  Source                    : sim_user_09.json
+  Explicitly Selected Tools : circular saw, stud finder, level
+  Dependency-Added Tools    : saw blades
+  Effective Tools           : circular saw, saw blades, stud finder, level
+  Query Data:
+    Query 1: "level floor joists" -> 5 match(es)
+      #1 [proj_172] Floor - Joist - Level | final=11.8375 (bm25=11.8375, penalty=-0.0) | missing: (none)
+      #2 [proj_874] Ceiling - Drop - Level | final=8.7298 (bm25=8.7298, penalty=-0.0) | missing: (none)
+      #3 [proj_410] Floor - Structure - Bolt | final=8.0589 (bm25=8.0589, penalty=-0.0) | missing: (none)
+      #4 [proj_609] Check - Square - Back | final=7.7025 (bm25=7.7025, penalty=-0.0) | missing: (none)
+      #5 [proj_538] Tape - Wire - Hole | final=7.1756 (bm25=7.1756, penalty=-0.0) | missing: (none)
+    Query 2: "cut framing lumber" -> 5 match(es)
+      #1 [proj_009] Plate - Frame - Bottom | final=9.1461 (bm25=9.1461, penalty=-0.0) | missing: (none)
+      #2 [proj_829] Drywall - Construction - Nail | final=8.9009 (bm25=8.9009, penalty=-0.0) | missing: (none)
+      #3 [proj_043] Blade - Circular - Circular Saw | final=7.9742 (bm25=7.9742, penalty=-0.0) | missing: (none)
+      #4 [proj_915] Drywall - Wall - Adhesive | final=6.1754 (bm25=6.1754, penalty=-0.0) | missing: (none)
+      #5 [proj_367] Framing - Wall - Help | final=5.8891 (bm25=5.8891, penalty=-0.0) | missing: (none)
+    Query 3: "sand metal weld" -> 5 match(es)
+      #1 [proj_818] Joint - Compound - Tape | final=7.6082 (bm25=7.6082, penalty=-0.0) | missing: (none)
+      #2 [proj_906] Solder - Center - Pliers | final=4.5518 (bm25=7.5518, penalty=-3.0) | missing: pliers
+      #3 [proj_877] Concrete - Drill - Stud Finder | final=2.0292 (bm25=8.0292, penalty=-6.0) | missing: hammer, drill
+      #4 [proj_649] Box - Pipe - Hammer | final=0.3368 (bm25=6.3368, penalty=-6.0) | missing: hammer, paintbrush
+      #5 [proj_117] Inch - Tub - Sandpaper | final=0.2062 (bm25=6.2062, penalty=-6.0) | missing: sandpaper, paintbrush
+    Query 4: "drill anchor holes" -> 5 match(es)
+      #1 [proj_527] Wall - Mounting - Drill | final=9.9881 (bm25=12.9881, penalty=-3.0) | missing: drill
+      #2 [proj_528] Screw - Back - Snug | final=8.6412 (bm25=8.6412, penalty=-0.0) | missing: (none)
+      #3 [proj_524] Hole - Rail - Drill | final=8.2384 (bm25=11.2384, penalty=-3.0) | missing: drill
+      #4 [proj_287] Wall - Back - Drill | final=7.8739 (bm25=10.8739, penalty=-3.0) | missing: drill
+      #5 [proj_529] Shelf - Pre - Drilled | final=7.8062 (bm25=7.8062, penalty=-0.0) | missing: (none)
+    Query 5: "repair wooden chair" -> 3 match(es)
+      #1 [proj_944] Fix - Install - Hands | final=11.1302 (bm25=11.1302, penalty=-0.0) | missing: (none)
+      #2 [proj_290] Tub - Lot - Need | final=5.5354 (bm25=5.5354, penalty=-0.0) | missing: (none)
+      #3 [proj_474] Hood - Wall - Drill Bits | final=-8.5169 (bm25=3.4831, penalty=-12.0) | missing: drill bits, angle grinder, reciprocating saw, drill
+    Query 6: "build planter box" -> 0 match(es)
+    Query 7: "attach metal brackets" -> 5 match(es)
+      #1 [proj_104] Sink - Left - Clips | final=10.6061 (bm25=10.6061, penalty=-0.0) | missing: (none)
+      #2 [proj_015] Bracket - Put - Level | final=8.758 (bm25=8.758, penalty=-0.0) | missing: (none)
+      #3 [proj_069] Cable - Box - Stud | final=7.423 (bm25=7.423, penalty=-0.0) | missing: (none)
+      #4 [proj_422] Door - System - Level | final=7.1057 (bm25=7.1057, penalty=-0.0) | missing: (none)
+      #5 [proj_817] Next - Attach - Metal | final=6.9465 (bm25=6.9465, penalty=-0.0) | missing: (none)
+    Query 8: "build garage shelving" -> 2 match(es)
+      #1 [proj_954] Back - Gwen - Drill | final=6.2312 (bm25=9.2312, penalty=-3.0) | missing: drill
+      #2 [proj_930] Shelves - Put - Utility Knife | final=-4.7483 (bm25=10.2517, penalty=-15.0) | missing: utility knife, putty knife, miter saw, nail gun, pry bar
+    Query 9: "grout ceramic tile" -> 5 match(es)
+      #1 [proj_209] Shower - Surround - Bead | final=16.1715 (bm25=16.1715, penalty=-0.0) | missing: (none)
+      #2 [proj_249] Flange - Tile - Case | final=12.0877 (bm25=12.0877, penalty=-0.0) | missing: (none)
+      #3 [proj_247] Tile - Find - Center | final=11.1036 (bm25=11.1036, penalty=-0.0) | missing: (none)
+      #4 [proj_089] Blade - Saw - Saw Blades | final=10.8901 (bm25=10.8901, penalty=-0.0) | missing: (none)
+      #5 [proj_088] Saw - Tile - Wet Tile Saw | final=9.2991 (bm25=12.2991, penalty=-3.0) | missing: wet tile saw
+    Query 10: "hang drywall studs" -> 5 match(es)
+      #1 [proj_522] Beams - Ceiling - Stud Finder | final=8.8319 (bm25=8.8319, penalty=-0.0) | missing: (none)
+      #2 [proj_585] Seal - Box - Kind | final=8.7797 (bm25=8.7797, penalty=-0.0) | missing: (none)
+      #3 [proj_832] Adhesive - Drywall - Screw | final=7.4132 (bm25=7.4132, penalty=-0.0) | missing: (none)
+      #4 [proj_038] Back - Forth - Put | final=7.2502 (bm25=7.2502, penalty=-0.0) | missing: (none)
+      #5 [proj_365] Floor - Wall - Hammer | final=6.9818 (bm25=9.9818, penalty=-3.0) | missing: hammer
+----------------------------------------------------------------------------------------
+[Tool Selection Group 10/20] sim_user_10_eval
+  Source                    : sim_user_10.json
+  Explicitly Selected Tools : pocket hole jig, circular saw
+  Dependency-Added Tools    : clamps, drill, drill bits, saw blades
+  Effective Tools           : pocket hole jig, clamps, drill, drill bits, circular saw, saw blades
+  Query Data:
+    Query 1: "hang drywall studs" -> 5 match(es)
+      #1 [proj_585] Seal - Box - Kind | final=8.7797 (bm25=8.7797, penalty=-0.0) | missing: (none)
+      #2 [proj_832] Adhesive - Drywall - Screw | final=7.4132 (bm25=7.4132, penalty=-0.0) | missing: (none)
+      #3 [proj_038] Back - Forth - Put | final=7.2502 (bm25=7.2502, penalty=-0.0) | missing: (none)
+      #4 [proj_527] Wall - Mounting - Drill | final=7.054 (bm25=7.054, penalty=-0.0) | missing: (none)
+      #5 [proj_365] Floor - Wall - Hammer | final=6.9818 (bm25=9.9818, penalty=-3.0) | missing: hammer
+    Query 2: "pocket hole cabinet" -> 5 match(es)
+      #1 [proj_143] Dishwasher - Hole - Pipe | final=7.7436 (bm25=7.7436, penalty=-0.0) | missing: (none)
+      #2 [proj_995] Wood - Find - Filler | final=7.1615 (bm25=7.1615, penalty=-0.0) | missing: (none)
+      #3 [proj_1050] Backpack - Put - Screwdriver | final=5.8893 (bm25=8.8893, penalty=-3.0) | missing: screwdriver
+      #4 [proj_632] Pipe - Water - Drill | final=4.6476 (bm25=4.6476, penalty=-0.0) | missing: (none)
+      #5 [proj_1007] Wall - Speaker - Drill | final=4.5692 (bm25=4.5692, penalty=-0.0) | missing: (none)
+    Query 3: "finish baseboard trim" -> 5 match(es)
+      #1 [proj_709] Carpentry - Today - Custom | final=11.6107 (bm25=11.6107, penalty=-0.0) | missing: (none)
+      #2 [proj_1024] Put - Cindy - Painting | final=9.645 (bm25=9.645, penalty=-0.0) | missing: (none)
+      #3 [proj_595] Attach - Paneling - Baseboard | final=9.3097 (bm25=9.3097, penalty=-0.0) | missing: (none)
+      #4 [proj_1066] Screws - Put - Finish | final=5.8168 (bm25=5.8168, penalty=-0.0) | missing: (none)
+      #5 [proj_951] Primer - Derek - Colors | final=5.6712 (bm25=5.6712, penalty=-0.0) | missing: (none)
+    Query 4: "build planter box" -> 0 match(es)
+    Query 5: "level floor joists" -> 5 match(es)
+      #1 [proj_172] Floor - Joist - Level | final=8.8375 (bm25=11.8375, penalty=-3.0) | missing: level
+      #2 [proj_410] Floor - Structure - Bolt | final=8.0589 (bm25=8.0589, penalty=-0.0) | missing: (none)
+      #3 [proj_533] Strapping - Joist - Drill | final=7.9727 (bm25=7.9727, penalty=-0.0) | missing: (none)
+      #4 [proj_609] Check - Square - Back | final=7.7025 (bm25=7.7025, penalty=-0.0) | missing: (none)
+      #5 [proj_538] Tape - Wire - Hole | final=7.1756 (bm25=7.1756, penalty=-0.0) | missing: (none)
+    Query 6: "drill anchor holes" -> 5 match(es)
+      #1 [proj_527] Wall - Mounting - Drill | final=12.9881 (bm25=12.9881, penalty=-0.0) | missing: (none)
+      #2 [proj_524] Hole - Rail - Drill | final=11.2384 (bm25=11.2384, penalty=-0.0) | missing: (none)
+      #3 [proj_287] Wall - Back - Drill | final=10.8739 (bm25=10.8739, penalty=-0.0) | missing: (none)
+      #4 [proj_286] Plastic - Lot - Drill Bits | final=10.6818 (bm25=10.6818, penalty=-0.0) | missing: (none)
+      #5 [proj_288] Toggle - Put - Drill | final=9.5543 (bm25=9.5543, penalty=-0.0) | missing: (none)
+    Query 7: "cut plywood panels" -> 5 match(es)
+      #1 [proj_205] Panel - Corner - Drill | final=9.3516 (bm25=9.3516, penalty=-0.0) | missing: (none)
+      #2 [proj_954] Back - Gwen - Drill | final=5.7821 (bm25=5.7821, penalty=-0.0) | missing: (none)
+      #3 [proj_595] Attach - Paneling - Baseboard | final=5.3607 (bm25=5.3607, penalty=-0.0) | missing: (none)
+      #4 [proj_947] Patch - Wall - Drill | final=5.2911 (bm25=5.2911, penalty=-0.0) | missing: (none)
+      #5 [proj_852] Board - Measure - Drill | final=4.8627 (bm25=4.8627, penalty=-0.0) | missing: (none)
+    Query 8: "build garage shelving" -> 2 match(es)
+      #1 [proj_954] Back - Gwen - Drill | final=9.2312 (bm25=9.2312, penalty=-0.0) | missing: (none)
+      #2 [proj_930] Shelves - Put - Utility Knife | final=-4.7483 (bm25=10.2517, penalty=-15.0) | missing: utility knife, putty knife, miter saw, nail gun, pry bar
+    Query 9: "install cabinet hinges" -> 5 match(es)
+      #1 [proj_958] Children - Goes - Precaution | final=8.0217 (bm25=8.0217, penalty=-0.0) | missing: (none)
+      #2 [proj_799] Nice - Glass - Door | final=7.6875 (bm25=7.6875, penalty=-0.0) | missing: (none)
+      #3 [proj_391] Door - Show - Drill | final=7.3831 (bm25=7.3831, penalty=-0.0) | missing: (none)
+      #4 [proj_788] Put - Hinges - Screw | final=7.1875 (bm25=7.1875, penalty=-0.0) | missing: (none)
+      #5 [proj_775] Take - Side - Shorter | final=6.9212 (bm25=6.9212, penalty=-0.0) | missing: (none)
+    Query 10: "level deck posts" -> 5 match(es)
+      #1 [proj_849] Foam - Video - Level | final=5.5547 (bm25=8.5547, penalty=-3.0) | missing: level
+      #2 [proj_413] Post - Little - Socket Wrench | final=3.8879 (bm25=9.8879, penalty=-6.0) | missing: socket wrench, level
+      #3 [proj_172] Floor - Joist - Level | final=3.5089 (bm25=6.5089, penalty=-3.0) | missing: level
+      #4 [proj_749] Difference - Products - Level | final=2.6936 (bm25=5.6936, penalty=-3.0) | missing: level
+      #5 [proj_449] Pump - Setup - Level | final=2.6605 (bm25=5.6605, penalty=-3.0) | missing: level
+----------------------------------------------------------------------------------------
+[Tool Selection Group 11/20] sim_user_11_eval
+  Source                    : sim_user_11.json
+  Explicitly Selected Tools : circular saw, clamps
+  Dependency-Added Tools    : saw blades
+  Effective Tools           : circular saw, saw blades, clamps
+  Query Data:
+    Query 1: "frame basement wall" -> 5 match(es)
+      #1 [proj_009] Plate - Frame - Bottom | final=9.6351 (bm25=9.6351, penalty=-0.0) | missing: (none)
+      #2 [proj_362] Wall - Floor - Floating | final=7.8882 (bm25=7.8882, penalty=-0.0) | missing: (none)
+      #3 [proj_742] Wall - Help - Cavity | final=6.8707 (bm25=6.8707, penalty=-0.0) | missing: (none)
+      #4 [proj_815] Frame - Wall - Catherine | final=6.8016 (bm25=6.8016, penalty=-0.0) | missing: (none)
+      #5 [proj_799] Nice - Glass - Door | final=6.4809 (bm25=6.4809, penalty=-0.0) | missing: (none)
+    Query 2: "attach metal brackets" -> 5 match(es)
+      #1 [proj_104] Sink - Left - Clips | final=10.6061 (bm25=10.6061, penalty=-0.0) | missing: (none)
+      #2 [proj_069] Cable - Box - Stud | final=7.423 (bm25=7.423, penalty=-0.0) | missing: (none)
+      #3 [proj_817] Next - Attach - Metal | final=6.9465 (bm25=6.9465, penalty=-0.0) | missing: (none)
+      #4 [proj_1065] Wire - Fixture - Light | final=6.807 (bm25=6.807, penalty=-0.0) | missing: (none)
+      #5 [proj_958] Children - Goes - Precaution | final=6.4571 (bm25=6.4571, penalty=-0.0) | missing: (none)
+    Query 3: "cut framing lumber" -> 5 match(es)
+      #1 [proj_009] Plate - Frame - Bottom | final=9.1461 (bm25=9.1461, penalty=-0.0) | missing: (none)
+      #2 [proj_829] Drywall - Construction - Nail | final=8.9009 (bm25=8.9009, penalty=-0.0) | missing: (none)
+      #3 [proj_043] Blade - Circular - Circular Saw | final=7.9742 (bm25=7.9742, penalty=-0.0) | missing: (none)
+      #4 [proj_915] Drywall - Wall - Adhesive | final=6.1754 (bm25=6.1754, penalty=-0.0) | missing: (none)
+      #5 [proj_367] Framing - Wall - Help | final=5.8891 (bm25=5.8891, penalty=-0.0) | missing: (none)
+    Query 4: "install shelf bracket" -> 5 match(es)
+      #1 [proj_014] Stud - First - Bracket | final=13.7635 (bm25=13.7635, penalty=-0.0) | missing: (none)
+      #2 [proj_529] Shelf - Pre - Drilled | final=13.2701 (bm25=13.2701, penalty=-0.0) | missing: (none)
+      #3 [proj_288] Toggle - Put - Drill | final=9.8091 (bm25=12.8091, penalty=-3.0) | missing: drill
+      #4 [proj_012] Need - Fold - Stud Finder | final=8.4347 (bm25=11.4347, penalty=-3.0) | missing: stud finder
+      #5 [proj_526] Lot - Wall - Drill | final=8.2818 (bm25=11.2818, penalty=-3.0) | missing: drill
+    Query 5: "tile backsplash wall" -> 5 match(es)
+      #1 [proj_546] Silicone - Stone - Clear | final=8.6329 (bm25=8.6329, penalty=-0.0) | missing: (none)
+      #2 [proj_512] Tile - Tiles - Full | final=5.6268 (bm25=5.6268, penalty=-0.0) | missing: (none)
+      #3 [proj_358] Tile - Tiles - Saw Blades | final=5.5071 (bm25=5.5071, penalty=-0.0) | missing: (none)
+      #4 [proj_295] Cut - Tile - Tub | final=5.1214 (bm25=5.1214, penalty=-0.0) | missing: (none)
+      #5 [proj_518] Center - Room - Lines | final=4.6175 (bm25=4.6175, penalty=-0.0) | missing: (none)
+    Query 6: "hang drywall studs" -> 5 match(es)
+      #1 [proj_585] Seal - Box - Kind | final=8.7797 (bm25=8.7797, penalty=-0.0) | missing: (none)
+      #2 [proj_832] Adhesive - Drywall - Screw | final=7.4132 (bm25=7.4132, penalty=-0.0) | missing: (none)
+      #3 [proj_038] Back - Forth - Put | final=7.2502 (bm25=7.2502, penalty=-0.0) | missing: (none)
+      #4 [proj_365] Floor - Wall - Hammer | final=6.9818 (bm25=9.9818, penalty=-3.0) | missing: hammer
+      #5 [proj_915] Drywall - Wall - Adhesive | final=6.6651 (bm25=6.6651, penalty=-0.0) | missing: (none)
+    Query 7: "trim molding corners" -> 5 match(es)
+      #1 [proj_1024] Put - Cindy - Painting | final=8.8775 (bm25=8.8775, penalty=-0.0) | missing: (none)
+      #2 [proj_516] Molding - Press - Corner | final=8.2098 (bm25=8.2098, penalty=-0.0) | missing: (none)
+      #3 [proj_237] Quarter - Surface - Saw Blades | final=7.6991 (bm25=7.6991, penalty=-0.0) | missing: (none)
+      #4 [proj_515] Molding - Grab - Adhesive | final=7.5571 (bm25=7.5571, penalty=-0.0) | missing: (none)
+      #5 [proj_1016] Molding - Lot - Let | final=7.2923 (bm25=7.2923, penalty=-0.0) | missing: (none)
+    Query 8: "cut plywood panels" -> 5 match(es)
+      #1 [proj_205] Panel - Corner - Drill | final=6.3516 (bm25=9.3516, penalty=-3.0) | missing: drill
+      #2 [proj_595] Attach - Paneling - Baseboard | final=5.3607 (bm25=5.3607, penalty=-0.0) | missing: (none)
+      #3 [proj_043] Blade - Circular - Circular Saw | final=4.723 (bm25=4.723, penalty=-0.0) | missing: (none)
+      #4 [proj_592] Chair - Help - Determine | final=4.5512 (bm25=4.5512, penalty=-0.0) | missing: (none)
+      #5 [proj_594] Around - Attach - Baseboard | final=4.5292 (bm25=4.5292, penalty=-0.0) | missing: (none)
+    Query 9: "build planter box" -> 0 match(es)
+    Query 10: "build garage shelving" -> 2 match(es)
+      #1 [proj_954] Back - Gwen - Drill | final=6.2312 (bm25=9.2312, penalty=-3.0) | missing: drill
+      #2 [proj_930] Shelves - Put - Utility Knife | final=-4.7483 (bm25=10.2517, penalty=-15.0) | missing: utility knife, putty knife, miter saw, nail gun, pry bar
+----------------------------------------------------------------------------------------
+[Tool Selection Group 12/20] sim_user_12_eval
+  Source                    : sim_user_12.json
+  Explicitly Selected Tools : circular saw, stud finder, level
+  Dependency-Added Tools    : saw blades
+  Effective Tools           : circular saw, saw blades, stud finder, level
+  Query Data:
+    Query 1: "clamp glued boards" -> 5 match(es)
+      #1 [proj_973] Glue - Pieces - Together | final=10.8012 (bm25=10.8012, penalty=-0.0) | missing: (none)
+      #2 [proj_1010] Clamp - Say - Take | final=8.4181 (bm25=11.4181, penalty=-3.0) | missing: clamps
+      #3 [proj_645] Water - Little - Clamps | final=2.5013 (bm25=5.5013, penalty=-3.0) | missing: clamps
+      #4 [proj_577] Little - Bit - Impact Driver | final=-0.1006 (bm25=2.8994, penalty=-3.0) | missing: impact driver
+      #5 [proj_153] Sink - Pipe - Clamps | final=-1.2452 (bm25=4.7548, penalty=-6.0) | missing: clamps, socket wrench
+    Query 2: "grout ceramic tile" -> 5 match(es)
+      #1 [proj_209] Shower - Surround - Bead | final=16.1715 (bm25=16.1715, penalty=-0.0) | missing: (none)
+      #2 [proj_249] Flange - Tile - Case | final=12.0877 (bm25=12.0877, penalty=-0.0) | missing: (none)
+      #3 [proj_247] Tile - Find - Center | final=11.1036 (bm25=11.1036, penalty=-0.0) | missing: (none)
+      #4 [proj_089] Blade - Saw - Saw Blades | final=10.8901 (bm25=10.8901, penalty=-0.0) | missing: (none)
+      #5 [proj_088] Saw - Tile - Wet Tile Saw | final=9.2991 (bm25=12.2991, penalty=-3.0) | missing: wet tile saw
+    Query 3: "frame basement wall" -> 5 match(es)
+      #1 [proj_009] Plate - Frame - Bottom | final=9.6351 (bm25=9.6351, penalty=-0.0) | missing: (none)
+      #2 [proj_362] Wall - Floor - Floating | final=7.8882 (bm25=7.8882, penalty=-0.0) | missing: (none)
+      #3 [proj_773] Door - French - Level | final=6.9466 (bm25=6.9466, penalty=-0.0) | missing: (none)
+      #4 [proj_742] Wall - Help - Cavity | final=6.8707 (bm25=6.8707, penalty=-0.0) | missing: (none)
+      #5 [proj_815] Frame - Wall - Catherine | final=6.8016 (bm25=6.8016, penalty=-0.0) | missing: (none)
+    Query 4: "level floor joists" -> 5 match(es)
+      #1 [proj_172] Floor - Joist - Level | final=11.8375 (bm25=11.8375, penalty=-0.0) | missing: (none)
+      #2 [proj_874] Ceiling - Drop - Level | final=8.7298 (bm25=8.7298, penalty=-0.0) | missing: (none)
+      #3 [proj_410] Floor - Structure - Bolt | final=8.0589 (bm25=8.0589, penalty=-0.0) | missing: (none)
+      #4 [proj_609] Check - Square - Back | final=7.7025 (bm25=7.7025, penalty=-0.0) | missing: (none)
+      #5 [proj_538] Tape - Wire - Hole | final=7.1756 (bm25=7.1756, penalty=-0.0) | missing: (none)
+    Query 5: "finish baseboard trim" -> 5 match(es)
+      #1 [proj_709] Carpentry - Today - Custom | final=11.6107 (bm25=11.6107, penalty=-0.0) | missing: (none)
+      #2 [proj_1024] Put - Cindy - Painting | final=9.645 (bm25=9.645, penalty=-0.0) | missing: (none)
+      #3 [proj_595] Attach - Paneling - Baseboard | final=9.3097 (bm25=9.3097, penalty=-0.0) | missing: (none)
+      #4 [proj_1066] Screws - Put - Finish | final=5.8168 (bm25=5.8168, penalty=-0.0) | missing: (none)
+      #5 [proj_951] Primer - Derek - Colors | final=5.6712 (bm25=5.6712, penalty=-0.0) | missing: (none)
+    Query 6: "build workbench" -> 4 match(es)
+      #1 [proj_284] Walls - Show - House | final=6.8767 (bm25=6.8767, penalty=-0.0) | missing: (none)
+      #2 [proj_029] Stain - Wood - Paintbrush | final=3.3969 (bm25=6.3969, penalty=-3.0) | missing: paintbrush
+      #3 [proj_1010] Clamp - Say - Take | final=2.4795 (bm25=5.4795, penalty=-3.0) | missing: clamps
+      #4 [proj_918] Cut - Circle - Jigsaw | final=-3.5662 (bm25=5.4338, penalty=-9.0) | missing: jigsaw, paint roller, drill
+    Query 7: "tile backsplash wall" -> 5 match(es)
+      #1 [proj_546] Silicone - Stone - Clear | final=8.6329 (bm25=8.6329, penalty=-0.0) | missing: (none)
+      #2 [proj_512] Tile - Tiles - Full | final=5.6268 (bm25=5.6268, penalty=-0.0) | missing: (none)
+      #3 [proj_358] Tile - Tiles - Saw Blades | final=5.5071 (bm25=5.5071, penalty=-0.0) | missing: (none)
+      #4 [proj_295] Cut - Tile - Tub | final=5.1214 (bm25=5.1214, penalty=-0.0) | missing: (none)
+      #5 [proj_518] Center - Room - Lines | final=4.6175 (bm25=4.6175, penalty=-0.0) | missing: (none)
+    Query 8: "plumbing pipe repair" -> 5 match(es)
+      #1 [proj_292] Pipe - Drain - Done | final=7.5414 (bm25=7.5414, penalty=-0.0) | missing: (none)
+      #2 [proj_264] Coming - Today - Video | final=6.8919 (bm25=6.8919, penalty=-0.0) | missing: (none)
+      #3 [proj_017] Rock - Need - Put | final=6.2655 (bm25=6.2655, penalty=-0.0) | missing: (none)
+      #4 [proj_620] Plumbing - Run - Directions | final=6.2534 (bm25=6.2534, penalty=-0.0) | missing: (none)
+      #5 [proj_647] Pipe - Vent - Tie | final=6.236 (bm25=6.236, penalty=-0.0) | missing: (none)
+    Query 9: "water heater maintenance" -> 5 match(es)
+      #1 [proj_740] House - Turn - Check | final=5.7644 (bm25=5.7644, penalty=-0.0) | missing: (none)
+      #2 [proj_1035] Toilet - Different - Water | final=5.7392 (bm25=5.7392, penalty=-0.0) | missing: (none)
+      #3 [proj_730] Kind - Camera - Bit | final=4.0933 (bm25=4.0933, penalty=-0.0) | missing: (none)
+      #4 [proj_1039] Water - Gaskets - Socket Wrench | final=3.8647 (bm25=6.8647, penalty=-3.0) | missing: socket wrench
+      #5 [proj_136] Little - Take - Paint Roller | final=1.884 (bm25=4.884, penalty=-3.0) | missing: paint roller
+    Query 10: "repair wooden chair" -> 3 match(es)
+      #1 [proj_944] Fix - Install - Hands | final=11.1302 (bm25=11.1302, penalty=-0.0) | missing: (none)
+      #2 [proj_290] Tub - Lot - Need | final=5.5354 (bm25=5.5354, penalty=-0.0) | missing: (none)
+      #3 [proj_474] Hood - Wall - Drill Bits | final=-8.5169 (bm25=3.4831, penalty=-12.0) | missing: drill bits, angle grinder, reciprocating saw, drill
+----------------------------------------------------------------------------------------
+[Tool Selection Group 13/20] sim_user_13_eval
+  Source                    : sim_user_13.json
+  Explicitly Selected Tools : drill
+  Dependency-Added Tools    : drill bits
+  Effective Tools           : drill, drill bits
+  Query Data:
+    Query 1: "mount tv wall" -> 5 match(es)
+      #1 [proj_1005] Remote - First - Home | final=12.183 (bm25=12.183, penalty=-0.0) | missing: (none)
+      #2 [proj_1006] Wall - Next - Socket Wrench | final=9.6783 (bm25=12.6783, penalty=-3.0) | missing: socket wrench
+      #3 [proj_033] Center - Mark - Point | final=7.3558 (bm25=7.3558, penalty=-0.0) | missing: (none)
+      #4 [proj_527] Wall - Mounting - Drill | final=6.129 (bm25=6.129, penalty=-0.0) | missing: (none)
+      #5 [proj_095] Line - Valve - Body | final=5.0608 (bm25=5.0608, penalty=-0.0) | missing: (none)
+    Query 2: "cut plywood panels" -> 5 match(es)
+      #1 [proj_205] Panel - Corner - Drill | final=9.3516 (bm25=9.3516, penalty=-0.0) | missing: (none)
+      #2 [proj_954] Back - Gwen - Drill | final=5.7821 (bm25=5.7821, penalty=-0.0) | missing: (none)
+      #3 [proj_595] Attach - Paneling - Baseboard | final=5.3607 (bm25=5.3607, penalty=-0.0) | missing: (none)
+      #4 [proj_947] Patch - Wall - Drill | final=5.2911 (bm25=5.2911, penalty=-0.0) | missing: (none)
+      #5 [proj_852] Board - Measure - Drill | final=4.8627 (bm25=4.8627, penalty=-0.0) | missing: (none)
+    Query 3: "trim molding corners" -> 5 match(es)
+      #1 [proj_1024] Put - Cindy - Painting | final=8.8775 (bm25=8.8775, penalty=-0.0) | missing: (none)
+      #2 [proj_516] Molding - Press - Corner | final=8.2098 (bm25=8.2098, penalty=-0.0) | missing: (none)
+      #3 [proj_515] Molding - Grab - Adhesive | final=7.5571 (bm25=7.5571, penalty=-0.0) | missing: (none)
+      #4 [proj_1016] Molding - Lot - Let | final=7.2923 (bm25=7.2923, penalty=-0.0) | missing: (none)
+      #5 [proj_1022] Crown - Molding - Glue | final=7.2201 (bm25=7.2201, penalty=-0.0) | missing: (none)
+    Query 4: "grout ceramic tile" -> 5 match(es)
+      #1 [proj_209] Shower - Surround - Bead | final=16.1715 (bm25=16.1715, penalty=-0.0) | missing: (none)
+      #2 [proj_249] Flange - Tile - Case | final=12.0877 (bm25=12.0877, penalty=-0.0) | missing: (none)
+      #3 [proj_247] Tile - Find - Center | final=11.1036 (bm25=11.1036, penalty=-0.0) | missing: (none)
+      #4 [proj_979] Show - Head - Hands | final=8.4381 (bm25=8.4381, penalty=-0.0) | missing: (none)
+      #5 [proj_089] Blade - Saw - Saw Blades | final=7.8901 (bm25=10.8901, penalty=-3.0) | missing: saw blades
+    Query 5: "build workbench" -> 4 match(es)
+      #1 [proj_284] Walls - Show - House | final=6.8767 (bm25=6.8767, penalty=-0.0) | missing: (none)
+      #2 [proj_029] Stain - Wood - Paintbrush | final=3.3969 (bm25=6.3969, penalty=-3.0) | missing: paintbrush
+      #3 [proj_1010] Clamp - Say - Take | final=2.4795 (bm25=5.4795, penalty=-3.0) | missing: clamps
+      #4 [proj_918] Cut - Circle - Jigsaw | final=-3.5662 (bm25=5.4338, penalty=-9.0) | missing: jigsaw, paint roller, saw blades
+    Query 6: "level floor joists" -> 5 match(es)
+      #1 [proj_172] Floor - Joist - Level | final=8.8375 (bm25=11.8375, penalty=-3.0) | missing: level
+      #2 [proj_410] Floor - Structure - Bolt | final=8.0589 (bm25=8.0589, penalty=-0.0) | missing: (none)
+      #3 [proj_533] Strapping - Joist - Drill | final=7.9727 (bm25=7.9727, penalty=-0.0) | missing: (none)
+      #4 [proj_609] Check - Square - Back | final=7.7025 (bm25=7.7025, penalty=-0.0) | missing: (none)
+      #5 [proj_538] Tape - Wire - Hole | final=7.1756 (bm25=7.1756, penalty=-0.0) | missing: (none)
+    Query 7: "frame basement wall" -> 5 match(es)
+      #1 [proj_009] Plate - Frame - Bottom | final=9.6351 (bm25=9.6351, penalty=-0.0) | missing: (none)
+      #2 [proj_362] Wall - Floor - Floating | final=7.8882 (bm25=7.8882, penalty=-0.0) | missing: (none)
+      #3 [proj_742] Wall - Help - Cavity | final=6.8707 (bm25=6.8707, penalty=-0.0) | missing: (none)
+      #4 [proj_815] Frame - Wall - Catherine | final=6.8016 (bm25=6.8016, penalty=-0.0) | missing: (none)
+      #5 [proj_799] Nice - Glass - Door | final=6.4809 (bm25=6.4809, penalty=-0.0) | missing: (none)
+    Query 8: "build planter box" -> 0 match(es)
+    Query 9: "drill anchor holes" -> 5 match(es)
+      #1 [proj_527] Wall - Mounting - Drill | final=12.9881 (bm25=12.9881, penalty=-0.0) | missing: (none)
+      #2 [proj_524] Hole - Rail - Drill | final=11.2384 (bm25=11.2384, penalty=-0.0) | missing: (none)
+      #3 [proj_287] Wall - Back - Drill | final=10.8739 (bm25=10.8739, penalty=-0.0) | missing: (none)
+      #4 [proj_286] Plastic - Lot - Drill Bits | final=10.6818 (bm25=10.6818, penalty=-0.0) | missing: (none)
+      #5 [proj_288] Toggle - Put - Drill | final=9.5543 (bm25=9.5543, penalty=-0.0) | missing: (none)
+    Query 10: "tile backsplash wall" -> 5 match(es)
+      #1 [proj_546] Silicone - Stone - Clear | final=8.6329 (bm25=8.6329, penalty=-0.0) | missing: (none)
+      #2 [proj_512] Tile - Tiles - Full | final=5.6268 (bm25=5.6268, penalty=-0.0) | missing: (none)
+      #3 [proj_295] Cut - Tile - Tub | final=5.1214 (bm25=5.1214, penalty=-0.0) | missing: (none)
+      #4 [proj_518] Center - Room - Lines | final=4.6175 (bm25=4.6175, penalty=-0.0) | missing: (none)
+      #5 [proj_209] Shower - Surround - Bead | final=4.6119 (bm25=4.6119, penalty=-0.0) | missing: (none)
+----------------------------------------------------------------------------------------
+[Tool Selection Group 14/20] sim_user_14_eval
+  Source                    : sim_user_14.json
+  Explicitly Selected Tools : pocket hole jig, circular saw
+  Dependency-Added Tools    : clamps, drill, drill bits, saw blades
+  Effective Tools           : pocket hole jig, clamps, drill, drill bits, circular saw, saw blades
+  Query Data:
+    Query 1: "plumbing pipe repair" -> 5 match(es)
+      #1 [proj_292] Pipe - Drain - Done | final=7.5414 (bm25=7.5414, penalty=-0.0) | missing: (none)
+      #2 [proj_264] Coming - Today - Video | final=6.8919 (bm25=6.8919, penalty=-0.0) | missing: (none)
+      #3 [proj_466] Pipe - Little - Clamps | final=6.7486 (bm25=6.7486, penalty=-0.0) | missing: (none)
+      #4 [proj_645] Water - Little - Clamps | final=6.5806 (bm25=6.5806, penalty=-0.0) | missing: (none)
+      #5 [proj_017] Rock - Need - Put | final=6.2655 (bm25=6.2655, penalty=-0.0) | missing: (none)
+    Query 2: "frame basement wall" -> 5 match(es)
+      #1 [proj_009] Plate - Frame - Bottom | final=9.6351 (bm25=9.6351, penalty=-0.0) | missing: (none)
+      #2 [proj_362] Wall - Floor - Floating | final=7.8882 (bm25=7.8882, penalty=-0.0) | missing: (none)
+      #3 [proj_742] Wall - Help - Cavity | final=6.8707 (bm25=6.8707, penalty=-0.0) | missing: (none)
+      #4 [proj_815] Frame - Wall - Catherine | final=6.8016 (bm25=6.8016, penalty=-0.0) | missing: (none)
+      #5 [proj_799] Nice - Glass - Door | final=6.4809 (bm25=6.4809, penalty=-0.0) | missing: (none)
+    Query 3: "clamp glued boards" -> 5 match(es)
+      #1 [proj_1010] Clamp - Say - Take | final=11.4181 (bm25=11.4181, penalty=-0.0) | missing: (none)
+      #2 [proj_973] Glue - Pieces - Together | final=10.8012 (bm25=10.8012, penalty=-0.0) | missing: (none)
+      #3 [proj_645] Water - Little - Clamps | final=5.5013 (bm25=5.5013, penalty=-0.0) | missing: (none)
+      #4 [proj_931] Frame - Attach - Circular Saw | final=1.0462 (bm25=7.0462, penalty=-6.0) | missing: speed square, level
+      #5 [proj_577] Little - Bit - Impact Driver | final=-0.1006 (bm25=2.8994, penalty=-3.0) | missing: impact driver
+    Query 4: "sand metal weld" -> 5 match(es)
+      #1 [proj_818] Joint - Compound - Tape | final=7.6082 (bm25=7.6082, penalty=-0.0) | missing: (none)
+      #2 [proj_906] Solder - Center - Pliers | final=4.5518 (bm25=7.5518, penalty=-3.0) | missing: pliers
+      #3 [proj_409] Bit - Drill - Hammer | final=3.4443 (bm25=6.4443, penalty=-3.0) | missing: hammer
+      #4 [proj_877] Concrete - Drill - Stud Finder | final=2.0292 (bm25=8.0292, penalty=-6.0) | missing: stud finder, hammer
+      #5 [proj_649] Box - Pipe - Hammer | final=0.3368 (bm25=6.3368, penalty=-6.0) | missing: hammer, paintbrush
+    Query 5: "hang drywall studs" -> 5 match(es)
+      #1 [proj_585] Seal - Box - Kind | final=8.7797 (bm25=8.7797, penalty=-0.0) | missing: (none)
+      #2 [proj_832] Adhesive - Drywall - Screw | final=7.4132 (bm25=7.4132, penalty=-0.0) | missing: (none)
+      #3 [proj_038] Back - Forth - Put | final=7.2502 (bm25=7.2502, penalty=-0.0) | missing: (none)
+      #4 [proj_527] Wall - Mounting - Drill | final=7.054 (bm25=7.054, penalty=-0.0) | missing: (none)
+      #5 [proj_365] Floor - Wall - Hammer | final=6.9818 (bm25=9.9818, penalty=-3.0) | missing: hammer
+    Query 6: "install cabinet hinges" -> 5 match(es)
+      #1 [proj_958] Children - Goes - Precaution | final=8.0217 (bm25=8.0217, penalty=-0.0) | missing: (none)
+      #2 [proj_799] Nice - Glass - Door | final=7.6875 (bm25=7.6875, penalty=-0.0) | missing: (none)
+      #3 [proj_391] Door - Show - Drill | final=7.3831 (bm25=7.3831, penalty=-0.0) | missing: (none)
+      #4 [proj_788] Put - Hinges - Screw | final=7.1875 (bm25=7.1875, penalty=-0.0) | missing: (none)
+      #5 [proj_775] Take - Side - Shorter | final=6.9212 (bm25=6.9212, penalty=-0.0) | missing: (none)
+    Query 7: "trim molding corners" -> 5 match(es)
+      #1 [proj_1024] Put - Cindy - Painting | final=8.8775 (bm25=8.8775, penalty=-0.0) | missing: (none)
+      #2 [proj_516] Molding - Press - Corner | final=8.2098 (bm25=8.2098, penalty=-0.0) | missing: (none)
+      #3 [proj_237] Quarter - Surface - Saw Blades | final=7.6991 (bm25=7.6991, penalty=-0.0) | missing: (none)
+      #4 [proj_515] Molding - Grab - Adhesive | final=7.5571 (bm25=7.5571, penalty=-0.0) | missing: (none)
+      #5 [proj_1016] Molding - Lot - Let | final=7.2923 (bm25=7.2923, penalty=-0.0) | missing: (none)
+    Query 8: "finish baseboard trim" -> 5 match(es)
+      #1 [proj_709] Carpentry - Today - Custom | final=11.6107 (bm25=11.6107, penalty=-0.0) | missing: (none)
+      #2 [proj_1024] Put - Cindy - Painting | final=9.645 (bm25=9.645, penalty=-0.0) | missing: (none)
+      #3 [proj_595] Attach - Paneling - Baseboard | final=9.3097 (bm25=9.3097, penalty=-0.0) | missing: (none)
+      #4 [proj_1066] Screws - Put - Finish | final=5.8168 (bm25=5.8168, penalty=-0.0) | missing: (none)
+      #5 [proj_951] Primer - Derek - Colors | final=5.6712 (bm25=5.6712, penalty=-0.0) | missing: (none)
+    Query 9: "level deck posts" -> 5 match(es)
+      #1 [proj_849] Foam - Video - Level | final=5.5547 (bm25=8.5547, penalty=-3.0) | missing: level
+      #2 [proj_413] Post - Little - Socket Wrench | final=3.8879 (bm25=9.8879, penalty=-6.0) | missing: socket wrench, level
+      #3 [proj_172] Floor - Joist - Level | final=3.5089 (bm25=6.5089, penalty=-3.0) | missing: level
+      #4 [proj_749] Difference - Products - Level | final=2.6936 (bm25=5.6936, penalty=-3.0) | missing: level
+      #5 [proj_449] Pump - Setup - Level | final=2.6605 (bm25=5.6605, penalty=-3.0) | missing: level
+    Query 10: "build workbench" -> 4 match(es)
+      #1 [proj_284] Walls - Show - House | final=6.8767 (bm25=6.8767, penalty=-0.0) | missing: (none)
+      #2 [proj_1010] Clamp - Say - Take | final=5.4795 (bm25=5.4795, penalty=-0.0) | missing: (none)
+      #3 [proj_029] Stain - Wood - Paintbrush | final=3.3969 (bm25=6.3969, penalty=-3.0) | missing: paintbrush
+      #4 [proj_918] Cut - Circle - Jigsaw | final=-0.5662 (bm25=5.4338, penalty=-6.0) | missing: jigsaw, paint roller
+----------------------------------------------------------------------------------------
+[Tool Selection Group 15/20] sim_user_15_eval
+  Source                    : sim_user_15.json
+  Explicitly Selected Tools : (none)
+  Dependency-Added Tools    : (none)
+  Effective Tools           : (none)
+  Query Data:
+    Query 1: "repair wooden chair" -> 3 match(es)
+      #1 [proj_944] Fix - Install - Hands | final=11.1302 (bm25=11.1302, penalty=-0.0) | missing: (none)
+      #2 [proj_290] Tub - Lot - Need | final=5.5354 (bm25=5.5354, penalty=-0.0) | missing: (none)
+      #3 [proj_474] Hood - Wall - Drill Bits | final=-11.5169 (bm25=3.4831, penalty=-15.0) | missing: drill bits, angle grinder, reciprocating saw, drill, level
+    Query 2: "attach metal brackets" -> 5 match(es)
+      #1 [proj_104] Sink - Left - Clips | final=10.6061 (bm25=10.6061, penalty=-0.0) | missing: (none)
+      #2 [proj_069] Cable - Box - Stud | final=7.423 (bm25=7.423, penalty=-0.0) | missing: (none)
+      #3 [proj_817] Next - Attach - Metal | final=6.9465 (bm25=6.9465, penalty=-0.0) | missing: (none)
+      #4 [proj_1065] Wire - Fixture - Light | final=6.807 (bm25=6.807, penalty=-0.0) | missing: (none)
+      #5 [proj_958] Children - Goes - Precaution | final=6.4571 (bm25=6.4571, penalty=-0.0) | missing: (none)
+    Query 3: "build workbench" -> 4 match(es)
+      #1 [proj_284] Walls - Show - House | final=6.8767 (bm25=6.8767, penalty=-0.0) | missing: (none)
+      #2 [proj_029] Stain - Wood - Paintbrush | final=3.3969 (bm25=6.3969, penalty=-3.0) | missing: paintbrush
+      #3 [proj_1010] Clamp - Say - Take | final=2.4795 (bm25=5.4795, penalty=-3.0) | missing: clamps
+      #4 [proj_918] Cut - Circle - Jigsaw | final=-6.5662 (bm25=5.4338, penalty=-12.0) | missing: jigsaw, paint roller, drill, saw blades
+    Query 4: "tile backsplash wall" -> 5 match(es)
+      #1 [proj_546] Silicone - Stone - Clear | final=8.6329 (bm25=8.6329, penalty=-0.0) | missing: (none)
+      #2 [proj_512] Tile - Tiles - Full | final=5.6268 (bm25=5.6268, penalty=-0.0) | missing: (none)
+      #3 [proj_295] Cut - Tile - Tub | final=5.1214 (bm25=5.1214, penalty=-0.0) | missing: (none)
+      #4 [proj_518] Center - Room - Lines | final=4.6175 (bm25=4.6175, penalty=-0.0) | missing: (none)
+      #5 [proj_209] Shower - Surround - Bead | final=4.6119 (bm25=4.6119, penalty=-0.0) | missing: (none)
+    Query 5: "install cabinet hinges" -> 5 match(es)
+      #1 [proj_958] Children - Goes - Precaution | final=8.0217 (bm25=8.0217, penalty=-0.0) | missing: (none)
+      #2 [proj_799] Nice - Glass - Door | final=7.6875 (bm25=7.6875, penalty=-0.0) | missing: (none)
+      #3 [proj_788] Put - Hinges - Screw | final=7.1875 (bm25=7.1875, penalty=-0.0) | missing: (none)
+      #4 [proj_775] Take - Side - Shorter | final=6.9212 (bm25=6.9212, penalty=-0.0) | missing: (none)
+      #5 [proj_655] Little - Caulking - Gap | final=6.6576 (bm25=6.6576, penalty=-0.0) | missing: (none)
+    Query 6: "mount tv wall" -> 5 match(es)
+      #1 [proj_1005] Remote - First - Home | final=12.183 (bm25=12.183, penalty=-0.0) | missing: (none)
+      #2 [proj_1006] Wall - Next - Socket Wrench | final=9.6783 (bm25=12.6783, penalty=-3.0) | missing: socket wrench
+      #3 [proj_033] Center - Mark - Point | final=7.3558 (bm25=7.3558, penalty=-0.0) | missing: (none)
+      #4 [proj_095] Line - Valve - Body | final=5.0608 (bm25=5.0608, penalty=-0.0) | missing: (none)
+      #5 [proj_802] Screw - Fine - Mounting | final=4.8976 (bm25=4.8976, penalty=-0.0) | missing: (none)
+    Query 7: "pocket hole cabinet" -> 5 match(es)
+      #1 [proj_143] Dishwasher - Hole - Pipe | final=7.7436 (bm25=7.7436, penalty=-0.0) | missing: (none)
+      #2 [proj_995] Wood - Find - Filler | final=7.1615 (bm25=7.1615, penalty=-0.0) | missing: (none)
+      #3 [proj_1050] Backpack - Put - Screwdriver | final=5.8893 (bm25=8.8893, penalty=-3.0) | missing: screwdriver
+      #4 [proj_1028] Lights - Put - Ceiling | final=4.1528 (bm25=4.1528, penalty=-0.0) | missing: (none)
+      #5 [proj_138] Fan - Hood - Screws | final=3.8538 (bm25=3.8538, penalty=-0.0) | missing: (none)
+    Query 8: "install shelf bracket" -> 5 match(es)
+      #1 [proj_014] Stud - First - Bracket | final=13.7635 (bm25=13.7635, penalty=-0.0) | missing: (none)
+      #2 [proj_529] Shelf - Pre - Drilled | final=13.2701 (bm25=13.2701, penalty=-0.0) | missing: (none)
+      #3 [proj_288] Toggle - Put - Drill | final=9.8091 (bm25=12.8091, penalty=-3.0) | missing: drill
+      #4 [proj_012] Need - Fold - Stud Finder | final=8.4347 (bm25=11.4347, penalty=-3.0) | missing: stud finder
+      #5 [proj_526] Lot - Wall - Drill | final=8.2818 (bm25=11.2818, penalty=-3.0) | missing: drill
+    Query 9: "drill anchor holes" -> 5 match(es)
+      #1 [proj_527] Wall - Mounting - Drill | final=9.9881 (bm25=12.9881, penalty=-3.0) | missing: drill
+      #2 [proj_528] Screw - Back - Snug | final=8.6412 (bm25=8.6412, penalty=-0.0) | missing: (none)
+      #3 [proj_524] Hole - Rail - Drill | final=8.2384 (bm25=11.2384, penalty=-3.0) | missing: drill
+      #4 [proj_287] Wall - Back - Drill | final=7.8739 (bm25=10.8739, penalty=-3.0) | missing: drill
+      #5 [proj_529] Shelf - Pre - Drilled | final=7.8062 (bm25=7.8062, penalty=-0.0) | missing: (none)
+    Query 10: "cut framing lumber" -> 5 match(es)
+      #1 [proj_009] Plate - Frame - Bottom | final=9.1461 (bm25=9.1461, penalty=-0.0) | missing: (none)
+      #2 [proj_829] Drywall - Construction - Nail | final=8.9009 (bm25=8.9009, penalty=-0.0) | missing: (none)
+      #3 [proj_915] Drywall - Wall - Adhesive | final=6.1754 (bm25=6.1754, penalty=-0.0) | missing: (none)
+      #4 [proj_367] Framing - Wall - Help | final=5.8891 (bm25=5.8891, penalty=-0.0) | missing: (none)
+      #5 [proj_295] Cut - Tile - Tub | final=4.2593 (bm25=4.2593, penalty=-0.0) | missing: (none)
+----------------------------------------------------------------------------------------
+[Tool Selection Group 16/20] sim_user_16_eval
+  Source                    : sim_user_16.json
+  Explicitly Selected Tools : drill
+  Dependency-Added Tools    : drill bits
+  Effective Tools           : drill, drill bits
+  Query Data:
+    Query 1: "level deck posts" -> 5 match(es)
+      #1 [proj_849] Foam - Video - Level | final=5.5547 (bm25=8.5547, penalty=-3.0) | missing: level
+      #2 [proj_413] Post - Little - Socket Wrench | final=3.8879 (bm25=9.8879, penalty=-6.0) | missing: socket wrench, level
+      #3 [proj_172] Floor - Joist - Level | final=3.5089 (bm25=6.5089, penalty=-3.0) | missing: level
+      #4 [proj_749] Difference - Products - Level | final=2.6936 (bm25=5.6936, penalty=-3.0) | missing: level
+      #5 [proj_449] Pump - Setup - Level | final=2.6605 (bm25=5.6605, penalty=-3.0) | missing: level
+    Query 2: "attach metal brackets" -> 5 match(es)
+      #1 [proj_104] Sink - Left - Clips | final=10.6061 (bm25=10.6061, penalty=-0.0) | missing: (none)
+      #2 [proj_069] Cable - Box - Stud | final=7.423 (bm25=7.423, penalty=-0.0) | missing: (none)
+      #3 [proj_817] Next - Attach - Metal | final=6.9465 (bm25=6.9465, penalty=-0.0) | missing: (none)
+      #4 [proj_1065] Wire - Fixture - Light | final=6.807 (bm25=6.807, penalty=-0.0) | missing: (none)
+      #5 [proj_958] Children - Goes - Precaution | final=6.4571 (bm25=6.4571, penalty=-0.0) | missing: (none)
+    Query 3: "cut framing lumber" -> 5 match(es)
+      #1 [proj_009] Plate - Frame - Bottom | final=9.1461 (bm25=9.1461, penalty=-0.0) | missing: (none)
+      #2 [proj_829] Drywall - Construction - Nail | final=8.9009 (bm25=8.9009, penalty=-0.0) | missing: (none)
+      #3 [proj_915] Drywall - Wall - Adhesive | final=6.1754 (bm25=6.1754, penalty=-0.0) | missing: (none)
+      #4 [proj_367] Framing - Wall - Help | final=5.8891 (bm25=5.8891, penalty=-0.0) | missing: (none)
+      #5 [proj_295] Cut - Tile - Tub | final=4.2593 (bm25=4.2593, penalty=-0.0) | missing: (none)
+    Query 4: "finish baseboard trim" -> 5 match(es)
+      #1 [proj_709] Carpentry - Today - Custom | final=11.6107 (bm25=11.6107, penalty=-0.0) | missing: (none)
+      #2 [proj_1024] Put - Cindy - Painting | final=9.645 (bm25=9.645, penalty=-0.0) | missing: (none)
+      #3 [proj_595] Attach - Paneling - Baseboard | final=9.3097 (bm25=9.3097, penalty=-0.0) | missing: (none)
+      #4 [proj_1066] Screws - Put - Finish | final=5.8168 (bm25=5.8168, penalty=-0.0) | missing: (none)
+      #5 [proj_951] Primer - Derek - Colors | final=5.6712 (bm25=5.6712, penalty=-0.0) | missing: (none)
+    Query 5: "hang drywall studs" -> 5 match(es)
+      #1 [proj_585] Seal - Box - Kind | final=8.7797 (bm25=8.7797, penalty=-0.0) | missing: (none)
+      #2 [proj_832] Adhesive - Drywall - Screw | final=7.4132 (bm25=7.4132, penalty=-0.0) | missing: (none)
+      #3 [proj_038] Back - Forth - Put | final=7.2502 (bm25=7.2502, penalty=-0.0) | missing: (none)
+      #4 [proj_527] Wall - Mounting - Drill | final=7.054 (bm25=7.054, penalty=-0.0) | missing: (none)
+      #5 [proj_365] Floor - Wall - Hammer | final=6.9818 (bm25=9.9818, penalty=-3.0) | missing: hammer
+    Query 6: "plumbing pipe repair" -> 5 match(es)
+      #1 [proj_292] Pipe - Drain - Done | final=7.5414 (bm25=7.5414, penalty=-0.0) | missing: (none)
+      #2 [proj_264] Coming - Today - Video | final=6.8919 (bm25=6.8919, penalty=-0.0) | missing: (none)
+      #3 [proj_017] Rock - Need - Put | final=6.2655 (bm25=6.2655, penalty=-0.0) | missing: (none)
+      #4 [proj_620] Plumbing - Run - Directions | final=6.2534 (bm25=6.2534, penalty=-0.0) | missing: (none)
+      #5 [proj_647] Pipe - Vent - Tie | final=6.236 (bm25=6.236, penalty=-0.0) | missing: (none)
+    Query 7: "install utility hooks" -> 5 match(es)
+      #1 [proj_745] Wires - Black - Four | final=5.3153 (bm25=5.3153, penalty=-0.0) | missing: (none)
+      #2 [proj_744] Switch - Box - Number | final=4.8618 (bm25=4.8618, penalty=-0.0) | missing: (none)
+      #3 [proj_017] Rock - Need - Put | final=4.8231 (bm25=4.8231, penalty=-0.0) | missing: (none)
+      #4 [proj_807] Put - Computer - Wiring | final=4.7083 (bm25=4.7083, penalty=-0.0) | missing: (none)
+      #5 [proj_653] Wire - Run - Back | final=4.6354 (bm25=4.6354, penalty=-0.0) | missing: (none)
+    Query 8: "water heater maintenance" -> 5 match(es)
+      #1 [proj_740] House - Turn - Check | final=5.7644 (bm25=5.7644, penalty=-0.0) | missing: (none)
+      #2 [proj_1035] Toilet - Different - Water | final=5.7392 (bm25=5.7392, penalty=-0.0) | missing: (none)
+      #3 [proj_730] Kind - Camera - Bit | final=4.0933 (bm25=4.0933, penalty=-0.0) | missing: (none)
+      #4 [proj_1039] Water - Gaskets - Socket Wrench | final=3.8647 (bm25=6.8647, penalty=-3.0) | missing: socket wrench
+      #5 [proj_136] Little - Take - Paint Roller | final=1.884 (bm25=4.884, penalty=-3.0) | missing: paint roller
+    Query 9: "trim molding corners" -> 5 match(es)
+      #1 [proj_1024] Put - Cindy - Painting | final=8.8775 (bm25=8.8775, penalty=-0.0) | missing: (none)
+      #2 [proj_516] Molding - Press - Corner | final=8.2098 (bm25=8.2098, penalty=-0.0) | missing: (none)
+      #3 [proj_515] Molding - Grab - Adhesive | final=7.5571 (bm25=7.5571, penalty=-0.0) | missing: (none)
+      #4 [proj_1016] Molding - Lot - Let | final=7.2923 (bm25=7.2923, penalty=-0.0) | missing: (none)
+      #5 [proj_1022] Crown - Molding - Glue | final=7.2201 (bm25=7.2201, penalty=-0.0) | missing: (none)
+    Query 10: "level floor joists" -> 5 match(es)
+      #1 [proj_172] Floor - Joist - Level | final=8.8375 (bm25=11.8375, penalty=-3.0) | missing: level
+      #2 [proj_410] Floor - Structure - Bolt | final=8.0589 (bm25=8.0589, penalty=-0.0) | missing: (none)
+      #3 [proj_533] Strapping - Joist - Drill | final=7.9727 (bm25=7.9727, penalty=-0.0) | missing: (none)
+      #4 [proj_609] Check - Square - Back | final=7.7025 (bm25=7.7025, penalty=-0.0) | missing: (none)
+      #5 [proj_538] Tape - Wire - Hole | final=7.1756 (bm25=7.1756, penalty=-0.0) | missing: (none)
+----------------------------------------------------------------------------------------
+[Tool Selection Group 17/20] sim_user_17_eval
+  Source                    : sim_user_17.json
+  Explicitly Selected Tools : drill, circular saw, angle grinder, level, clamps, screwdriver
+  Dependency-Added Tools    : drill bits, saw blades
+  Effective Tools           : drill, drill bits, circular saw, saw blades, angle grinder, clamps, level, screwdriver
+  Query Data:
+    Query 1: "clamp glued boards" -> 5 match(es)
+      #1 [proj_1010] Clamp - Say - Take | final=11.4181 (bm25=11.4181, penalty=-0.0) | missing: (none)
+      #2 [proj_973] Glue - Pieces - Together | final=10.8012 (bm25=10.8012, penalty=-0.0) | missing: (none)
+      #3 [proj_645] Water - Little - Clamps | final=5.5013 (bm25=5.5013, penalty=-0.0) | missing: (none)
+      #4 [proj_931] Frame - Attach - Circular Saw | final=4.0462 (bm25=7.0462, penalty=-3.0) | missing: speed square
+      #5 [proj_153] Sink - Pipe - Clamps | final=1.7548 (bm25=4.7548, penalty=-3.0) | missing: socket wrench
+    Query 2: "cut plywood panels" -> 5 match(es)
+      #1 [proj_205] Panel - Corner - Drill | final=9.3516 (bm25=9.3516, penalty=-0.0) | missing: (none)
+      #2 [proj_954] Back - Gwen - Drill | final=5.7821 (bm25=5.7821, penalty=-0.0) | missing: (none)
+      #3 [proj_595] Attach - Paneling - Baseboard | final=5.3607 (bm25=5.3607, penalty=-0.0) | missing: (none)
+      #4 [proj_947] Patch - Wall - Drill | final=5.2911 (bm25=5.2911, penalty=-0.0) | missing: (none)
+      #5 [proj_725] Tub - Put - Level | final=5.1183 (bm25=5.1183, penalty=-0.0) | missing: (none)
+    Query 3: "sand metal weld" -> 5 match(es)
+      #1 [proj_818] Joint - Compound - Tape | final=7.6082 (bm25=7.6082, penalty=-0.0) | missing: (none)
+      #2 [proj_906] Solder - Center - Pliers | final=4.5518 (bm25=7.5518, penalty=-3.0) | missing: pliers
+      #3 [proj_409] Bit - Drill - Hammer | final=3.4443 (bm25=6.4443, penalty=-3.0) | missing: hammer
+      #4 [proj_877] Concrete - Drill - Stud Finder | final=2.0292 (bm25=8.0292, penalty=-6.0) | missing: stud finder, hammer
+      #5 [proj_649] Box - Pipe - Hammer | final=0.3368 (bm25=6.3368, penalty=-6.0) | missing: hammer, paintbrush
+    Query 4: "finish baseboard trim" -> 5 match(es)
+      #1 [proj_709] Carpentry - Today - Custom | final=11.6107 (bm25=11.6107, penalty=-0.0) | missing: (none)
+      #2 [proj_1024] Put - Cindy - Painting | final=9.645 (bm25=9.645, penalty=-0.0) | missing: (none)
+      #3 [proj_595] Attach - Paneling - Baseboard | final=9.3097 (bm25=9.3097, penalty=-0.0) | missing: (none)
+      #4 [proj_1066] Screws - Put - Finish | final=5.8168 (bm25=5.8168, penalty=-0.0) | missing: (none)
+      #5 [proj_951] Primer - Derek - Colors | final=5.6712 (bm25=5.6712, penalty=-0.0) | missing: (none)
+    Query 5: "build planter box" -> 0 match(es)
+    Query 6: "mount tv wall" -> 5 match(es)
+      #1 [proj_1005] Remote - First - Home | final=12.183 (bm25=12.183, penalty=-0.0) | missing: (none)
+      #2 [proj_1006] Wall - Next - Socket Wrench | final=9.6783 (bm25=12.6783, penalty=-3.0) | missing: socket wrench
+      #3 [proj_033] Center - Mark - Point | final=7.3558 (bm25=7.3558, penalty=-0.0) | missing: (none)
+      #4 [proj_527] Wall - Mounting - Drill | final=6.129 (bm25=6.129, penalty=-0.0) | missing: (none)
+      #5 [proj_237] Quarter - Surface - Saw Blades | final=5.2035 (bm25=5.2035, penalty=-0.0) | missing: (none)
+    Query 7: "build garage shelving" -> 2 match(es)
+      #1 [proj_954] Back - Gwen - Drill | final=9.2312 (bm25=9.2312, penalty=-0.0) | missing: (none)
+      #2 [proj_930] Shelves - Put - Utility Knife | final=-4.7483 (bm25=10.2517, penalty=-15.0) | missing: utility knife, putty knife, miter saw, nail gun, pry bar
+    Query 8: "install cabinet hinges" -> 5 match(es)
+      #1 [proj_958] Children - Goes - Precaution | final=8.0217 (bm25=8.0217, penalty=-0.0) | missing: (none)
+      #2 [proj_799] Nice - Glass - Door | final=7.6875 (bm25=7.6875, penalty=-0.0) | missing: (none)
+      #3 [proj_391] Door - Show - Drill | final=7.3831 (bm25=7.3831, penalty=-0.0) | missing: (none)
+      #4 [proj_788] Put - Hinges - Screw | final=7.1875 (bm25=7.1875, penalty=-0.0) | missing: (none)
+      #5 [proj_775] Take - Side - Shorter | final=6.9212 (bm25=6.9212, penalty=-0.0) | missing: (none)
+    Query 9: "grout ceramic tile" -> 5 match(es)
+      #1 [proj_209] Shower - Surround - Bead | final=16.1715 (bm25=16.1715, penalty=-0.0) | missing: (none)
+      #2 [proj_249] Flange - Tile - Case | final=12.0877 (bm25=12.0877, penalty=-0.0) | missing: (none)
+      #3 [proj_247] Tile - Find - Center | final=11.1036 (bm25=11.1036, penalty=-0.0) | missing: (none)
+      #4 [proj_089] Blade - Saw - Saw Blades | final=10.8901 (bm25=10.8901, penalty=-0.0) | missing: (none)
+      #5 [proj_088] Saw - Tile - Wet Tile Saw | final=9.2991 (bm25=12.2991, penalty=-3.0) | missing: wet tile saw
+    Query 10: "frame basement wall" -> 5 match(es)
+      #1 [proj_009] Plate - Frame - Bottom | final=9.6351 (bm25=9.6351, penalty=-0.0) | missing: (none)
+      #2 [proj_362] Wall - Floor - Floating | final=7.8882 (bm25=7.8882, penalty=-0.0) | missing: (none)
+      #3 [proj_773] Door - French - Level | final=6.9466 (bm25=6.9466, penalty=-0.0) | missing: (none)
+      #4 [proj_742] Wall - Help - Cavity | final=6.8707 (bm25=6.8707, penalty=-0.0) | missing: (none)
+      #5 [proj_815] Frame - Wall - Catherine | final=6.8016 (bm25=6.8016, penalty=-0.0) | missing: (none)
+----------------------------------------------------------------------------------------
+[Tool Selection Group 18/20] sim_user_18_eval
+  Source                    : sim_user_18.json
+  Explicitly Selected Tools : drill
+  Dependency-Added Tools    : drill bits
+  Effective Tools           : drill, drill bits
+  Query Data:
+    Query 1: "pocket hole cabinet" -> 5 match(es)
+      #1 [proj_143] Dishwasher - Hole - Pipe | final=7.7436 (bm25=7.7436, penalty=-0.0) | missing: (none)
+      #2 [proj_995] Wood - Find - Filler | final=7.1615 (bm25=7.1615, penalty=-0.0) | missing: (none)
+      #3 [proj_1050] Backpack - Put - Screwdriver | final=5.8893 (bm25=8.8893, penalty=-3.0) | missing: screwdriver
+      #4 [proj_632] Pipe - Water - Drill | final=4.6476 (bm25=4.6476, penalty=-0.0) | missing: (none)
+      #5 [proj_1007] Wall - Speaker - Drill | final=4.5692 (bm25=4.5692, penalty=-0.0) | missing: (none)
+    Query 2: "install utility hooks" -> 5 match(es)
+      #1 [proj_745] Wires - Black - Four | final=5.3153 (bm25=5.3153, penalty=-0.0) | missing: (none)
+      #2 [proj_744] Switch - Box - Number | final=4.8618 (bm25=4.8618, penalty=-0.0) | missing: (none)
+      #3 [proj_017] Rock - Need - Put | final=4.8231 (bm25=4.8231, penalty=-0.0) | missing: (none)
+      #4 [proj_807] Put - Computer - Wiring | final=4.7083 (bm25=4.7083, penalty=-0.0) | missing: (none)
+      #5 [proj_653] Wire - Run - Back | final=4.6354 (bm25=4.6354, penalty=-0.0) | missing: (none)
+    Query 3: "cut framing lumber" -> 5 match(es)
+      #1 [proj_009] Plate - Frame - Bottom | final=9.1461 (bm25=9.1461, penalty=-0.0) | missing: (none)
+      #2 [proj_829] Drywall - Construction - Nail | final=8.9009 (bm25=8.9009, penalty=-0.0) | missing: (none)
+      #3 [proj_915] Drywall - Wall - Adhesive | final=6.1754 (bm25=6.1754, penalty=-0.0) | missing: (none)
+      #4 [proj_367] Framing - Wall - Help | final=5.8891 (bm25=5.8891, penalty=-0.0) | missing: (none)
+      #5 [proj_295] Cut - Tile - Tub | final=4.2593 (bm25=4.2593, penalty=-0.0) | missing: (none)
+    Query 4: "repair wooden chair" -> 3 match(es)
+      #1 [proj_944] Fix - Install - Hands | final=11.1302 (bm25=11.1302, penalty=-0.0) | missing: (none)
+      #2 [proj_290] Tub - Lot - Need | final=5.5354 (bm25=5.5354, penalty=-0.0) | missing: (none)
+      #3 [proj_474] Hood - Wall - Drill Bits | final=-5.5169 (bm25=3.4831, penalty=-9.0) | missing: angle grinder, reciprocating saw, level
+    Query 5: "build workbench" -> 4 match(es)
+      #1 [proj_284] Walls - Show - House | final=6.8767 (bm25=6.8767, penalty=-0.0) | missing: (none)
+      #2 [proj_029] Stain - Wood - Paintbrush | final=3.3969 (bm25=6.3969, penalty=-3.0) | missing: paintbrush
+      #3 [proj_1010] Clamp - Say - Take | final=2.4795 (bm25=5.4795, penalty=-3.0) | missing: clamps
+      #4 [proj_918] Cut - Circle - Jigsaw | final=-3.5662 (bm25=5.4338, penalty=-9.0) | missing: jigsaw, paint roller, saw blades
+    Query 6: "drill anchor holes" -> 5 match(es)
+      #1 [proj_527] Wall - Mounting - Drill | final=12.9881 (bm25=12.9881, penalty=-0.0) | missing: (none)
+      #2 [proj_524] Hole - Rail - Drill | final=11.2384 (bm25=11.2384, penalty=-0.0) | missing: (none)
+      #3 [proj_287] Wall - Back - Drill | final=10.8739 (bm25=10.8739, penalty=-0.0) | missing: (none)
+      #4 [proj_286] Plastic - Lot - Drill Bits | final=10.6818 (bm25=10.6818, penalty=-0.0) | missing: (none)
+      #5 [proj_288] Toggle - Put - Drill | final=9.5543 (bm25=9.5543, penalty=-0.0) | missing: (none)
+    Query 7: "finish baseboard trim" -> 5 match(es)
+      #1 [proj_709] Carpentry - Today - Custom | final=11.6107 (bm25=11.6107, penalty=-0.0) | missing: (none)
+      #2 [proj_1024] Put - Cindy - Painting | final=9.645 (bm25=9.645, penalty=-0.0) | missing: (none)
+      #3 [proj_595] Attach - Paneling - Baseboard | final=9.3097 (bm25=9.3097, penalty=-0.0) | missing: (none)
+      #4 [proj_1066] Screws - Put - Finish | final=5.8168 (bm25=5.8168, penalty=-0.0) | missing: (none)
+      #5 [proj_951] Primer - Derek - Colors | final=5.6712 (bm25=5.6712, penalty=-0.0) | missing: (none)
+    Query 8: "level deck posts" -> 5 match(es)
+      #1 [proj_849] Foam - Video - Level | final=5.5547 (bm25=8.5547, penalty=-3.0) | missing: level
+      #2 [proj_413] Post - Little - Socket Wrench | final=3.8879 (bm25=9.8879, penalty=-6.0) | missing: socket wrench, level
+      #3 [proj_172] Floor - Joist - Level | final=3.5089 (bm25=6.5089, penalty=-3.0) | missing: level
+      #4 [proj_749] Difference - Products - Level | final=2.6936 (bm25=5.6936, penalty=-3.0) | missing: level
+      #5 [proj_449] Pump - Setup - Level | final=2.6605 (bm25=5.6605, penalty=-3.0) | missing: level
+    Query 9: "clamp glued boards" -> 5 match(es)
+      #1 [proj_973] Glue - Pieces - Together | final=10.8012 (bm25=10.8012, penalty=-0.0) | missing: (none)
+      #2 [proj_1010] Clamp - Say - Take | final=8.4181 (bm25=11.4181, penalty=-3.0) | missing: clamps
+      #3 [proj_645] Water - Little - Clamps | final=2.5013 (bm25=5.5013, penalty=-3.0) | missing: clamps
+      #4 [proj_577] Little - Bit - Impact Driver | final=-0.1006 (bm25=2.8994, penalty=-3.0) | missing: impact driver
+      #5 [proj_153] Sink - Pipe - Clamps | final=-4.2452 (bm25=4.7548, penalty=-9.0) | missing: clamps, socket wrench, level
+    Query 10: "plumbing pipe repair" -> 5 match(es)
+      #1 [proj_292] Pipe - Drain - Done | final=7.5414 (bm25=7.5414, penalty=-0.0) | missing: (none)
+      #2 [proj_264] Coming - Today - Video | final=6.8919 (bm25=6.8919, penalty=-0.0) | missing: (none)
+      #3 [proj_017] Rock - Need - Put | final=6.2655 (bm25=6.2655, penalty=-0.0) | missing: (none)
+      #4 [proj_620] Plumbing - Run - Directions | final=6.2534 (bm25=6.2534, penalty=-0.0) | missing: (none)
+      #5 [proj_647] Pipe - Vent - Tie | final=6.236 (bm25=6.236, penalty=-0.0) | missing: (none)
+----------------------------------------------------------------------------------------
+[Tool Selection Group 19/20] sim_user_19_eval
+  Source                    : sim_user_19.json
+  Explicitly Selected Tools : drill
+  Dependency-Added Tools    : drill bits
+  Effective Tools           : drill, drill bits
+  Query Data:
+    Query 1: "build planter box" -> 0 match(es)
+    Query 2: "plumbing pipe repair" -> 5 match(es)
+      #1 [proj_292] Pipe - Drain - Done | final=7.5414 (bm25=7.5414, penalty=-0.0) | missing: (none)
+      #2 [proj_264] Coming - Today - Video | final=6.8919 (bm25=6.8919, penalty=-0.0) | missing: (none)
+      #3 [proj_017] Rock - Need - Put | final=6.2655 (bm25=6.2655, penalty=-0.0) | missing: (none)
+      #4 [proj_620] Plumbing - Run - Directions | final=6.2534 (bm25=6.2534, penalty=-0.0) | missing: (none)
+      #5 [proj_647] Pipe - Vent - Tie | final=6.236 (bm25=6.236, penalty=-0.0) | missing: (none)
+    Query 3: "install shelf bracket" -> 5 match(es)
+      #1 [proj_014] Stud - First - Bracket | final=13.7635 (bm25=13.7635, penalty=-0.0) | missing: (none)
+      #2 [proj_529] Shelf - Pre - Drilled | final=13.2701 (bm25=13.2701, penalty=-0.0) | missing: (none)
+      #3 [proj_288] Toggle - Put - Drill | final=12.8091 (bm25=12.8091, penalty=-0.0) | missing: (none)
+      #4 [proj_526] Lot - Wall - Drill | final=11.2818 (bm25=11.2818, penalty=-0.0) | missing: (none)
+      #5 [proj_012] Need - Fold - Stud Finder | final=8.4347 (bm25=11.4347, penalty=-3.0) | missing: stud finder
+    Query 4: "pocket hole cabinet" -> 5 match(es)
+      #1 [proj_143] Dishwasher - Hole - Pipe | final=7.7436 (bm25=7.7436, penalty=-0.0) | missing: (none)
+      #2 [proj_995] Wood - Find - Filler | final=7.1615 (bm25=7.1615, penalty=-0.0) | missing: (none)
+      #3 [proj_1050] Backpack - Put - Screwdriver | final=5.8893 (bm25=8.8893, penalty=-3.0) | missing: screwdriver
+      #4 [proj_632] Pipe - Water - Drill | final=4.6476 (bm25=4.6476, penalty=-0.0) | missing: (none)
+      #5 [proj_1007] Wall - Speaker - Drill | final=4.5692 (bm25=4.5692, penalty=-0.0) | missing: (none)
+    Query 5: "cut framing lumber" -> 5 match(es)
+      #1 [proj_009] Plate - Frame - Bottom | final=9.1461 (bm25=9.1461, penalty=-0.0) | missing: (none)
+      #2 [proj_829] Drywall - Construction - Nail | final=8.9009 (bm25=8.9009, penalty=-0.0) | missing: (none)
+      #3 [proj_915] Drywall - Wall - Adhesive | final=6.1754 (bm25=6.1754, penalty=-0.0) | missing: (none)
+      #4 [proj_367] Framing - Wall - Help | final=5.8891 (bm25=5.8891, penalty=-0.0) | missing: (none)
+      #5 [proj_295] Cut - Tile - Tub | final=4.2593 (bm25=4.2593, penalty=-0.0) | missing: (none)
+    Query 6: "install utility hooks" -> 5 match(es)
+      #1 [proj_745] Wires - Black - Four | final=5.3153 (bm25=5.3153, penalty=-0.0) | missing: (none)
+      #2 [proj_744] Switch - Box - Number | final=4.8618 (bm25=4.8618, penalty=-0.0) | missing: (none)
+      #3 [proj_017] Rock - Need - Put | final=4.8231 (bm25=4.8231, penalty=-0.0) | missing: (none)
+      #4 [proj_807] Put - Computer - Wiring | final=4.7083 (bm25=4.7083, penalty=-0.0) | missing: (none)
+      #5 [proj_653] Wire - Run - Back | final=4.6354 (bm25=4.6354, penalty=-0.0) | missing: (none)
+    Query 7: "repair wooden chair" -> 3 match(es)
+      #1 [proj_944] Fix - Install - Hands | final=11.1302 (bm25=11.1302, penalty=-0.0) | missing: (none)
+      #2 [proj_290] Tub - Lot - Need | final=5.5354 (bm25=5.5354, penalty=-0.0) | missing: (none)
+      #3 [proj_474] Hood - Wall - Drill Bits | final=-5.5169 (bm25=3.4831, penalty=-9.0) | missing: angle grinder, reciprocating saw, level
+    Query 8: "level deck posts" -> 5 match(es)
+      #1 [proj_849] Foam - Video - Level | final=5.5547 (bm25=8.5547, penalty=-3.0) | missing: level
+      #2 [proj_413] Post - Little - Socket Wrench | final=3.8879 (bm25=9.8879, penalty=-6.0) | missing: socket wrench, level
+      #3 [proj_172] Floor - Joist - Level | final=3.5089 (bm25=6.5089, penalty=-3.0) | missing: level
+      #4 [proj_749] Difference - Products - Level | final=2.6936 (bm25=5.6936, penalty=-3.0) | missing: level
+      #5 [proj_449] Pump - Setup - Level | final=2.6605 (bm25=5.6605, penalty=-3.0) | missing: level
+    Query 9: "frame basement wall" -> 5 match(es)
+      #1 [proj_009] Plate - Frame - Bottom | final=9.6351 (bm25=9.6351, penalty=-0.0) | missing: (none)
+      #2 [proj_362] Wall - Floor - Floating | final=7.8882 (bm25=7.8882, penalty=-0.0) | missing: (none)
+      #3 [proj_742] Wall - Help - Cavity | final=6.8707 (bm25=6.8707, penalty=-0.0) | missing: (none)
+      #4 [proj_815] Frame - Wall - Catherine | final=6.8016 (bm25=6.8016, penalty=-0.0) | missing: (none)
+      #5 [proj_799] Nice - Glass - Door | final=6.4809 (bm25=6.4809, penalty=-0.0) | missing: (none)
+    Query 10: "water heater maintenance" -> 5 match(es)
+      #1 [proj_740] House - Turn - Check | final=5.7644 (bm25=5.7644, penalty=-0.0) | missing: (none)
+      #2 [proj_1035] Toilet - Different - Water | final=5.7392 (bm25=5.7392, penalty=-0.0) | missing: (none)
+      #3 [proj_730] Kind - Camera - Bit | final=4.0933 (bm25=4.0933, penalty=-0.0) | missing: (none)
+      #4 [proj_1039] Water - Gaskets - Socket Wrench | final=3.8647 (bm25=6.8647, penalty=-3.0) | missing: socket wrench
+      #5 [proj_136] Little - Take - Paint Roller | final=1.884 (bm25=4.884, penalty=-3.0) | missing: paint roller
+----------------------------------------------------------------------------------------
+[Tool Selection Group 20/20] sim_user_20_eval
+  Source                    : sim_user_20.json
+  Explicitly Selected Tools : pocket hole jig, circular saw
+  Dependency-Added Tools    : clamps, drill, drill bits, saw blades
+  Effective Tools           : pocket hole jig, clamps, drill, drill bits, circular saw, saw blades
+  Query Data:
+    Query 1: "water heater maintenance" -> 5 match(es)
+      #1 [proj_740] House - Turn - Check | final=5.7644 (bm25=5.7644, penalty=-0.0) | missing: (none)
+      #2 [proj_1035] Toilet - Different - Water | final=5.7392 (bm25=5.7392, penalty=-0.0) | missing: (none)
+      #3 [proj_730] Kind - Camera - Bit | final=4.0933 (bm25=4.0933, penalty=-0.0) | missing: (none)
+      #4 [proj_1039] Water - Gaskets - Socket Wrench | final=3.8647 (bm25=6.8647, penalty=-3.0) | missing: socket wrench
+      #5 [proj_136] Little - Take - Paint Roller | final=1.884 (bm25=4.884, penalty=-3.0) | missing: paint roller
+    Query 2: "attach metal brackets" -> 5 match(es)
+      #1 [proj_104] Sink - Left - Clips | final=10.6061 (bm25=10.6061, penalty=-0.0) | missing: (none)
+      #2 [proj_069] Cable - Box - Stud | final=7.423 (bm25=7.423, penalty=-0.0) | missing: (none)
+      #3 [proj_817] Next - Attach - Metal | final=6.9465 (bm25=6.9465, penalty=-0.0) | missing: (none)
+      #4 [proj_1065] Wire - Fixture - Light | final=6.807 (bm25=6.807, penalty=-0.0) | missing: (none)
+      #5 [proj_958] Children - Goes - Precaution | final=6.4571 (bm25=6.4571, penalty=-0.0) | missing: (none)
+    Query 3: "sand metal weld" -> 5 match(es)
+      #1 [proj_818] Joint - Compound - Tape | final=7.6082 (bm25=7.6082, penalty=-0.0) | missing: (none)
+      #2 [proj_906] Solder - Center - Pliers | final=4.5518 (bm25=7.5518, penalty=-3.0) | missing: pliers
+      #3 [proj_409] Bit - Drill - Hammer | final=3.4443 (bm25=6.4443, penalty=-3.0) | missing: hammer
+      #4 [proj_877] Concrete - Drill - Stud Finder | final=2.0292 (bm25=8.0292, penalty=-6.0) | missing: stud finder, hammer
+      #5 [proj_649] Box - Pipe - Hammer | final=0.3368 (bm25=6.3368, penalty=-6.0) | missing: hammer, paintbrush
+    Query 4: "finish baseboard trim" -> 5 match(es)
+      #1 [proj_709] Carpentry - Today - Custom | final=11.6107 (bm25=11.6107, penalty=-0.0) | missing: (none)
+      #2 [proj_1024] Put - Cindy - Painting | final=9.645 (bm25=9.645, penalty=-0.0) | missing: (none)
+      #3 [proj_595] Attach - Paneling - Baseboard | final=9.3097 (bm25=9.3097, penalty=-0.0) | missing: (none)
+      #4 [proj_1066] Screws - Put - Finish | final=5.8168 (bm25=5.8168, penalty=-0.0) | missing: (none)
+      #5 [proj_951] Primer - Derek - Colors | final=5.6712 (bm25=5.6712, penalty=-0.0) | missing: (none)
+    Query 5: "hang drywall studs" -> 5 match(es)
+      #1 [proj_585] Seal - Box - Kind | final=8.7797 (bm25=8.7797, penalty=-0.0) | missing: (none)
+      #2 [proj_832] Adhesive - Drywall - Screw | final=7.4132 (bm25=7.4132, penalty=-0.0) | missing: (none)
+      #3 [proj_038] Back - Forth - Put | final=7.2502 (bm25=7.2502, penalty=-0.0) | missing: (none)
+      #4 [proj_527] Wall - Mounting - Drill | final=7.054 (bm25=7.054, penalty=-0.0) | missing: (none)
+      #5 [proj_365] Floor - Wall - Hammer | final=6.9818 (bm25=9.9818, penalty=-3.0) | missing: hammer
+    Query 6: "drill anchor holes" -> 5 match(es)
+      #1 [proj_527] Wall - Mounting - Drill | final=12.9881 (bm25=12.9881, penalty=-0.0) | missing: (none)
+      #2 [proj_524] Hole - Rail - Drill | final=11.2384 (bm25=11.2384, penalty=-0.0) | missing: (none)
+      #3 [proj_287] Wall - Back - Drill | final=10.8739 (bm25=10.8739, penalty=-0.0) | missing: (none)
+      #4 [proj_286] Plastic - Lot - Drill Bits | final=10.6818 (bm25=10.6818, penalty=-0.0) | missing: (none)
+      #5 [proj_288] Toggle - Put - Drill | final=9.5543 (bm25=9.5543, penalty=-0.0) | missing: (none)
+    Query 7: "clamp glued boards" -> 5 match(es)
+      #1 [proj_1010] Clamp - Say - Take | final=11.4181 (bm25=11.4181, penalty=-0.0) | missing: (none)
+      #2 [proj_973] Glue - Pieces - Together | final=10.8012 (bm25=10.8012, penalty=-0.0) | missing: (none)
+      #3 [proj_645] Water - Little - Clamps | final=5.5013 (bm25=5.5013, penalty=-0.0) | missing: (none)
+      #4 [proj_931] Frame - Attach - Circular Saw | final=1.0462 (bm25=7.0462, penalty=-6.0) | missing: speed square, level
+      #5 [proj_577] Little - Bit - Impact Driver | final=-0.1006 (bm25=2.8994, penalty=-3.0) | missing: impact driver
+    Query 8: "level deck posts" -> 5 match(es)
+      #1 [proj_849] Foam - Video - Level | final=5.5547 (bm25=8.5547, penalty=-3.0) | missing: level
+      #2 [proj_413] Post - Little - Socket Wrench | final=3.8879 (bm25=9.8879, penalty=-6.0) | missing: socket wrench, level
+      #3 [proj_172] Floor - Joist - Level | final=3.5089 (bm25=6.5089, penalty=-3.0) | missing: level
+      #4 [proj_749] Difference - Products - Level | final=2.6936 (bm25=5.6936, penalty=-3.0) | missing: level
+      #5 [proj_449] Pump - Setup - Level | final=2.6605 (bm25=5.6605, penalty=-3.0) | missing: level
+    Query 9: "pocket hole cabinet" -> 5 match(es)
+      #1 [proj_143] Dishwasher - Hole - Pipe | final=7.7436 (bm25=7.7436, penalty=-0.0) | missing: (none)
+      #2 [proj_995] Wood - Find - Filler | final=7.1615 (bm25=7.1615, penalty=-0.0) | missing: (none)
+      #3 [proj_1050] Backpack - Put - Screwdriver | final=5.8893 (bm25=8.8893, penalty=-3.0) | missing: screwdriver
+      #4 [proj_632] Pipe - Water - Drill | final=4.6476 (bm25=4.6476, penalty=-0.0) | missing: (none)
+      #5 [proj_1007] Wall - Speaker - Drill | final=4.5692 (bm25=4.5692, penalty=-0.0) | missing: (none)
+    Query 10: "install utility hooks" -> 5 match(es)
+      #1 [proj_745] Wires - Black - Four | final=5.3153 (bm25=5.3153, penalty=-0.0) | missing: (none)
+      #2 [proj_744] Switch - Box - Number | final=4.8618 (bm25=4.8618, penalty=-0.0) | missing: (none)
+      #3 [proj_017] Rock - Need - Put | final=4.8231 (bm25=4.8231, penalty=-0.0) | missing: (none)
+      #4 [proj_807] Put - Computer - Wiring | final=4.7083 (bm25=4.7083, penalty=-0.0) | missing: (none)
+      #5 [proj_653] Wire - Run - Back | final=4.6354 (bm25=4.6354, penalty=-0.0) | missing: (none)
+----------------------------------------------------------------------------------------

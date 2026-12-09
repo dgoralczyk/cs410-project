@@ -1,0 +1,31 @@
+{
+  "user_id": "sim_user_13",
+  "case_name": "sim_user_13_eval",
+  "inventory_profile": "cordless_drill_kit",
+  "explicitly_selected_tools": [
+    "drill"
+  ],
+  "dependency_added_tools": [
+    "drill bits"
+  ],
+  "effective_tools": [
+    "drill",
+    "drill bits"
+  ],
+  "selected_tools": [
+    "drill",
+    "drill bits"
+  ],
+  "queries": [
+    "mount tv wall",
+    "cut plywood panels",
+    "trim molding corners",
+    "grout ceramic tile",
+    "build workbench",
+    "level floor joists",
+    "frame basement wall",
+    "build planter box",
+    "drill anchor holes",
+    "tile backsplash wall"
+  ]
+}

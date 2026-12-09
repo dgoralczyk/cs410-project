@@ -1,0 +1,18 @@
+{
+  "suite_dir": "/mnt/c/Users/regis/desktop/cs410/project/data/sim_20_users",
+  "user_files_evaluated": 20,
+  "penalty_weight": 3.0,
+  "min_relevance_score": 2.0,
+  "floor_zero": true,
+  "total_queries": 200,
+  "non_empty_queries": 191,
+  "non_empty_query_rate": 0.955,
+  "returned_items": 912,
+  "zero_missing_tool_rate": 0.7741,
+  "avg_missing_tools_per_item": 0.341,
+  "top5_rank_shift_queries": 172,
+  "top5_rank_shift_rate": 0.9005,
+  "negative_score_items": 35,
+  "negative_score_rate": 0.0384,
+  "floored_score_items": 35
+}

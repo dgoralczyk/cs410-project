@@ -1,0 +1,49 @@
+{
+  "user_id": "sim_user_17",
+  "case_name": "sim_user_17_eval",
+  "inventory_profile": "broad_diy_garage",
+  "explicitly_selected_tools": [
+    "drill",
+    "circular saw",
+    "angle grinder",
+    "level",
+    "clamps",
+    "screwdriver"
+  ],
+  "dependency_added_tools": [
+    "drill bits",
+    "saw blades"
+  ],
+  "effective_tools": [
+    "drill",
+    "drill bits",
+    "circular saw",
+    "saw blades",
+    "angle grinder",
+    "clamps",
+    "level",
+    "screwdriver"
+  ],
+  "selected_tools": [
+    "drill",
+    "drill bits",
+    "circular saw",
+    "saw blades",
+    "angle grinder",
+    "clamps",
+    "level",
+    "screwdriver"
+  ],
+  "queries": [
+    "clamp glued boards",
+    "cut plywood panels",
+    "sand metal weld",
+    "finish baseboard trim",
+    "build planter box",
+    "mount tv wall",
+    "build garage shelving",
+    "install cabinet hinges",
+    "grout ceramic tile",
+    "frame basement wall"
+  ]
+}

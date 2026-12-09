@@ -1,0 +1,30 @@
+{
+  "user_id": "sim_user_02",
+  "case_name": "sim_user_02_eval",
+  "inventory_profile": "minimal_hand_tools",
+  "explicitly_selected_tools": [
+    "screwdriver",
+    "level"
+  ],
+  "dependency_added_tools": [],
+  "effective_tools": [
+    "screwdriver",
+    "level"
+  ],
+  "selected_tools": [
+    "screwdriver",
+    "level"
+  ],
+  "queries": [
+    "build workbench",
+    "cut framing lumber",
+    "sand metal weld",
+    "pocket hole cabinet",
+    "frame basement wall",
+    "clamp glued boards",
+    "install utility hooks",
+    "finish baseboard trim",
+    "build planter box",
+    "cut plywood panels"
+  ]
+}

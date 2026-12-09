@@ -1,0 +1,43 @@
+{
+  "user_id": "sim_user_14",
+  "case_name": "sim_user_14_eval",
+  "inventory_profile": "pocket_hole_woodworker",
+  "explicitly_selected_tools": [
+    "pocket hole jig",
+    "circular saw"
+  ],
+  "dependency_added_tools": [
+    "clamps",
+    "drill",
+    "drill bits",
+    "saw blades"
+  ],
+  "effective_tools": [
+    "pocket hole jig",
+    "clamps",
+    "drill",
+    "drill bits",
+    "circular saw",
+    "saw blades"
+  ],
+  "selected_tools": [
+    "pocket hole jig",
+    "clamps",
+    "drill",
+    "drill bits",
+    "circular saw",
+    "saw blades"
+  ],
+  "queries": [
+    "plumbing pipe repair",
+    "frame basement wall",
+    "clamp glued boards",
+    "sand metal weld",
+    "hang drywall studs",
+    "install cabinet hinges",
+    "trim molding corners",
+    "finish baseboard trim",
+    "level deck posts",
+    "build workbench"
+  ]
+}

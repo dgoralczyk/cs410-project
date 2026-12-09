@@ -1,0 +1,37 @@
+{
+  "user_id": "sim_user_05",
+  "case_name": "sim_user_05_eval",
+  "inventory_profile": "framing_and_stud_kit",
+  "explicitly_selected_tools": [
+    "circular saw",
+    "stud finder",
+    "level"
+  ],
+  "dependency_added_tools": [
+    "saw blades"
+  ],
+  "effective_tools": [
+    "circular saw",
+    "saw blades",
+    "stud finder",
+    "level"
+  ],
+  "selected_tools": [
+    "circular saw",
+    "saw blades",
+    "stud finder",
+    "level"
+  ],
+  "queries": [
+    "cut framing lumber",
+    "finish baseboard trim",
+    "mount tv wall",
+    "plumbing pipe repair",
+    "clamp glued boards",
+    "install cabinet hinges",
+    "drill anchor holes",
+    "sand metal weld",
+    "install utility hooks",
+    "install shelf bracket"
+  ]
+}

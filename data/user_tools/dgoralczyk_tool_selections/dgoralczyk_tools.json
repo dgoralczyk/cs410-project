@@ -1,0 +1,30 @@
+{
+  "user_id": "dgoralczyk",
+  "explicitly_selected_tools": [
+    "angle grinder",
+    "cordless drill",
+    "drill"
+  ],
+  "dependency_added_tools": [
+    "clamps",
+    "drill bits"
+  ],
+  "effective_tools": [
+    "angle grinder",
+    "clamps",
+    "cordless drill",
+    "drill",
+    "drill bits"
+  ],
+  "selected_tools": [
+    "angle grinder",
+    "clamps",
+    "cordless drill",
+    "drill",
+    "drill bits"
+  ],
+  "queries": [
+    "closet",
+    "bench"
+  ]
+}

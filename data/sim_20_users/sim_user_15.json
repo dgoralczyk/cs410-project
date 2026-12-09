@@ -1,0 +1,21 @@
+{
+  "user_id": "sim_user_15",
+  "case_name": "sim_user_15_eval",
+  "inventory_profile": "empty_garage",
+  "explicitly_selected_tools": [],
+  "dependency_added_tools": [],
+  "effective_tools": [],
+  "selected_tools": [],
+  "queries": [
+    "repair wooden chair",
+    "attach metal brackets",
+    "build workbench",
+    "tile backsplash wall",
+    "install cabinet hinges",
+    "mount tv wall",
+    "pocket hole cabinet",
+    "install shelf bracket",
+    "drill anchor holes",
+    "cut framing lumber"
+  ]
+}

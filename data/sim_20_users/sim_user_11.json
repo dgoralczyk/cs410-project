@@ -1,0 +1,34 @@
+{
+  "user_id": "sim_user_11",
+  "case_name": "sim_user_11_eval",
+  "inventory_profile": "saw_and_clamp_shop",
+  "explicitly_selected_tools": [
+    "circular saw",
+    "clamps"
+  ],
+  "dependency_added_tools": [
+    "saw blades"
+  ],
+  "effective_tools": [
+    "circular saw",
+    "saw blades",
+    "clamps"
+  ],
+  "selected_tools": [
+    "circular saw",
+    "saw blades",
+    "clamps"
+  ],
+  "queries": [
+    "frame basement wall",
+    "attach metal brackets",
+    "cut framing lumber",
+    "install shelf bracket",
+    "tile backsplash wall",
+    "hang drywall studs",
+    "trim molding corners",
+    "cut plywood panels",
+    "build planter box",
+    "build garage shelving"
+  ]
+}

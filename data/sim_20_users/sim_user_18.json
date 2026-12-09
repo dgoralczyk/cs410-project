@@ -1,0 +1,31 @@
+{
+  "user_id": "sim_user_18",
+  "case_name": "sim_user_18_eval",
+  "inventory_profile": "cordless_drill_kit",
+  "explicitly_selected_tools": [
+    "drill"
+  ],
+  "dependency_added_tools": [
+    "drill bits"
+  ],
+  "effective_tools": [
+    "drill",
+    "drill bits"
+  ],
+  "selected_tools": [
+    "drill",
+    "drill bits"
+  ],
+  "queries": [
+    "pocket hole cabinet",
+    "install utility hooks",
+    "cut framing lumber",
+    "repair wooden chair",
+    "build workbench",
+    "drill anchor holes",
+    "finish baseboard trim",
+    "level deck posts",
+    "clamp glued boards",
+    "plumbing pipe repair"
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "tools": [
+    "air compressor",
+    "angle grinder",
+    "band saw",
+    "bar clamps",
+    "belt sander",
+    "brad nailer",
+    "bucket",
+    "c-clamps",
+    "caulk gun",
+    "chop saw",
+    "circular saw",
+    "clamps",
+    "compound miter saw",
+    "cordless drill",
+    "drill",
+    "drill bits",
+    "drill press",
+    "driver bits",
+    "finish nailer",
+    "framing nailer",
+    "hammer",
+    "impact driver",
+    "jigsaw",
+    "joint knife",
+    "kreg jig",
+    "laser level",
+    "level",
+    "measuring tape",
+    "miter saw",
+    "nail gun",
+    "orbital sander",
+    "paint roller",
+    "paint sprayer",
+    "paintbrush",
+    "palm sander",
+    "plunge router",
+    "pneumatic nailer",
+    "pocket hole jig",
+    "pry bar",
+    "random orbital sander",
+    "reciprocating saw",
+    "router",
+    "router bits",
+    "sandpaper",
+    "saw blades",
+    "screwdriver",
+    "socket wrench",
+    "speed square",
+    "stud finder",
+    "table saw",
+    "tile cutter",
+    "tiling trowel",
+    "torque wrench",
+    "trim router",
+    "utility knife",
+    "welder",
+    "wet tile saw"
+  ],
+  "dependencies": {
+    "angle grinder": [
+      "clamps"
+    ],
+    "belt sander": [
+      "sandpaper"
+    ],
+    "brad nailer": [
+      "air compressor"
+    ],
+    "chop saw": [
+      "miter saw"
+    ],
+    "circular saw": [
+      "saw blades"
+    ],
+    "compound miter saw": [
+      "miter saw"
+    ],
+    "cordless drill": [
+      "drill",
+      "drill bits"
+    ],
+    "drill": [
+      "drill bits"
+    ],
+    "drill press": [
+      "drill",
+      "drill bits"
+    ],
+    "finish nailer": [
+      "air compressor"
+    ],
+    "framing nailer": [
+      "air compressor"
+    ],
+    "impact driver": [
+      "driver bits"
+    ],
+    "jigsaw": [
+      "saw blades"
+    ],
+    "kreg jig": [
+      "pocket hole jig"
+    ],
+    "miter saw": [
+      "saw blades"
+    ],
+    "nail gun": [
+      "air compressor"
+    ],
+    "orbital sander": [
+      "sandpaper"
+    ],
+    "paint roller": [
+      "bucket"
+    ],
+    "paint sprayer": [
+      "air compressor"
+    ],
+    "palm sander": [
+      "sandpaper"
+    ],
+    "plunge router": [
+      "router",
+      "router bits"
+    ],
+    "pneumatic nailer": [
+      "air compressor"
+    ],
+    "pocket hole jig": [
+      "clamps",
+      "drill"
+    ],
+    "random orbital sander": [
+      "orbital sander",
+      "sandpaper"
+    ],
+    "reciprocating saw": [
+      "saw blades"
+    ],
+    "router": [
+      "router bits"
+    ],
+    "table saw": [
+      "saw blades"
+    ],
+    "trim router": [
+      "router",
+      "router bits"
+    ],
+    "welder": [
+      "angle grinder",
+      "clamps"
+    ],
+    "wet tile saw": [
+      "bucket",
+      "tile cutter"
+    ]
+  }
+}
+

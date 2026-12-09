@@ -1,0 +1,31 @@
+{
+  "user_id": "sim_user_01",
+  "case_name": "sim_user_01_eval",
+  "inventory_profile": "cordless_drill_kit",
+  "explicitly_selected_tools": [
+    "drill"
+  ],
+  "dependency_added_tools": [
+    "drill bits"
+  ],
+  "effective_tools": [
+    "drill",
+    "drill bits"
+  ],
+  "selected_tools": [
+    "drill",
+    "drill bits"
+  ],
+  "queries": [
+    "build workbench",
+    "level deck posts",
+    "level floor joists",
+    "pocket hole cabinet",
+    "water heater maintenance",
+    "hang drywall studs",
+    "tile backsplash wall",
+    "finish baseboard trim",
+    "cut framing lumber",
+    "cut plywood panels"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "user_id": "sim_user_03",
+  "case_name": "sim_user_03_eval",
+  "inventory_profile": "metal_and_grind_kit",
+  "explicitly_selected_tools": [
+    "angle grinder",
+    "drill"
+  ],
+  "dependency_added_tools": [
+    "clamps",
+    "drill bits"
+  ],
+  "effective_tools": [
+    "angle grinder",
+    "clamps",
+    "drill",
+    "drill bits"
+  ],
+  "selected_tools": [
+    "angle grinder",
+    "clamps",
+    "drill",
+    "drill bits"
+  ],
+  "queries": [
+    "grout ceramic tile",
+    "drill anchor holes",
+    "level floor joists",
+    "build workbench",
+    "trim molding corners",
+    "cut plywood panels",
+    "repair wooden chair",
+    "build planter box",
+    "hang drywall studs",
+    "sand metal weld"
+  ]
+}

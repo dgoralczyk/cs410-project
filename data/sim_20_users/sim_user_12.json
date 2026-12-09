@@ -1,0 +1,37 @@
+{
+  "user_id": "sim_user_12",
+  "case_name": "sim_user_12_eval",
+  "inventory_profile": "framing_and_stud_kit",
+  "explicitly_selected_tools": [
+    "circular saw",
+    "stud finder",
+    "level"
+  ],
+  "dependency_added_tools": [
+    "saw blades"
+  ],
+  "effective_tools": [
+    "circular saw",
+    "saw blades",
+    "stud finder",
+    "level"
+  ],
+  "selected_tools": [
+    "circular saw",
+    "saw blades",
+    "stud finder",
+    "level"
+  ],
+  "queries": [
+    "clamp glued boards",
+    "grout ceramic tile",
+    "frame basement wall",
+    "level floor joists",
+    "finish baseboard trim",
+    "build workbench",
+    "tile backsplash wall",
+    "plumbing pipe repair",
+    "water heater maintenance",
+    "repair wooden chair"
+  ]
+}
