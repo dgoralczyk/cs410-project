@@ -7,10 +7,10 @@ An inventory-aware information retrieval and project ranking system for DIY tuto
  1. [Project Demonstration Video](#project-demonstration-video)
  2. [Directory Hierarchy](#directory-hierarchy)
  3. [Environment Setup (WSL & Conda)](#environment-setup-wsl--conda)
- 4. [Dataset & Corpus Generation (`DIY_dataset.csv` $\rightarrow$ `DIY_corpus.json`)](#dataset--corpus-generation)
+ 4. [Dataset & Corpus Generation](#dataset--corpus-generation)
  5. [Design & Code Considerations](#design--code-considerations)
  6. [Key Improvements Over Original Design](#key-improvements-over-original-design)
- 7. [Desktop User Interface (`pyqt_tool_search_ui.py`)](#desktop-user-interface)
+ 7. [Desktop User Interface](#desktop-user-interface)
  8. [Results & Evaluation Report](#results--evaluation-report)
  9. [Reproducing Experiments & Workflows](#reproducing-experiments--workflows)
 10. [Appendix A: Complete Project File Reference](#appendix-a-complete-project-file-reference)
@@ -79,35 +79,117 @@ An inventory-aware information retrieval and project ranking system for DIY tuto
 
 ## Environment Setup (WSL & Conda)
 
-### 1. Windows Subsystem for Linux (WSL)
+### Why `PyQt5` and WSLg Are Needed
 
-This workflow is developed and executed in a Linux environment under WSL (Ubuntu/Debian-based). Ensure your project directory resides on the native Linux filesystem (e.g., `~/...`) rather than `/mnt/c/...` for fast file I/O, JSON parsing, and script execution.
+* **`PyQt5` (Python GUI Framework):** Needed if you plan to launch the graphical desktop application (`python code/pyqt_tool_search_ui.py`), which renders its window, tool checkboxes, tabs, and dialogs using Qt widgets. If you only run headless command-line scripts (`scripts/*.sh`, `code/app.py`, `code/backend_runner.py`), a graphical window is not opened.
+* **WSLg (Windows Subsystem for Linux GUI):** WSLg is Microsoft's built-in Linux GUI bridge (`Wayland` + `X11`/`XWayland`) that allows Linux graphical applications like `PyQt5` to open and display natively on your Windows desktop without installing a separate third-party X server. **Step 1** installs WSLg automatically as part of modern WSL, and **Step 2** installs the Linux X11/XCB and OpenGL client libraries that Qt/`PyQt5` needs to connect to WSLg.
 
-Make shell scripts in `scripts/` executable:
+#### How to Check If You Have WSLg
+
+Inside your Ubuntu terminal, run:
 
 ```bash
-chmod +x scripts/*.sh
+echo "DISPLAY=$DISPLAY WAYLAND_DISPLAY=$WAYLAND_DISPLAY"
+ls -la /mnt/wslg 2>/dev/null || echo "No /mnt/wslg mount"
 ```
 
-### 2. Conda Environment Setup
+* **WSLg is active** if `DISPLAY` is non-empty (typically `:0`), `WAYLAND_DISPLAY` is set (such as `wayland-0`), and `/mnt/wslg` exists.
+* **WSLg is not active** if both variables are empty and `/mnt/wslg` is missing (for example, on older Windows 10 builds or outdated WSL installs). Running `wsl --update` in PowerShell (or performing the optional fresh install in **Step 1** below) enables WSLg on supported Windows 10/11 systems.
 
-Create and activate a dedicated Conda environment for the project using **Python 3.14**:
+### 1. (Optional) Unregister `Ubuntu`, Uninstall `WSL`, and Reinstall Fresh (PowerShell)
+
+> **Note:** If you already have a working, reliable WSL `Ubuntu` installation with WSLg support, you may skip this step and proceed directly to **Step 2**. Only run the commands below if you are setting up WSL for the first time or need to reset a corrupted/hanging WSL installation. Installing modern WSL (`wsl --install -d Ubuntu`) automatically bundles **WSLg** on supported Windows 10/11 systems.
+
+```powershell
+wsl --list --all
+wsl --unregister Ubuntu
+```
+
+In an **Administrator PowerShell** window:
+
+```powershell
+wsl --uninstall
+wsl --install -d Ubuntu
+```
+
+If `wsl --uninstall` hangs on a stuck `wsl` or `msiexec` process, terminate stuck processes and reboot Windows before reinstalling:
+
+```powershell
+taskkill /F /IM wsl.exe /T 2>$null
+taskkill /F /IM wslservice.exe /T 2>$null
+Get-Process msiexec -ErrorAction SilentlyContinue | Stop-Process -Force
+```
+
+When `Ubuntu` launches, create your Linux username and password.
+
+### 2. Install System and Qt/WSLg XCB Libraries (Ubuntu Terminal)
+
+Install `wget`, `git`, and the Linux X11/XCB, keyboard, font, and OpenGL/EGL libraries required for Qt/`PyQt5` to render through WSLg:
 
 ```bash
+cd ~
+sudo apt update && sudo apt install -y \
+  wget \
+  git \
+  libxcb-icccm4 \
+  libxcb-image0 \
+  libxcb-keysyms1 \
+  libxcb-render-util0 \
+  libxcb-shape0 \
+  libxcb-randr0 \
+  libxcb-xfixes0 \
+  libxcb-xinerama0 \
+  libxcb-cursor0 \
+  libxkbcommon0 \
+  libxkbcommon-x11-0 \
+  libdbus-1-3 \
+  libfontconfig1 \
+  libegl1 \
+  libgl1
+```
+
+### 3. Install Miniconda in Batch Mode (Ubuntu Terminal)
+
+```bash
+cd ~
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+bash Miniconda3-latest-Linux-x86_64.sh -b -p "$HOME/miniconda3"
+~/miniconda3/bin/conda init bash
+source ~/.bashrc
+rm Miniconda3-latest-Linux-x86_64.sh
+```
+
+### 4. Accept Anaconda Terms of Service (ToS), Create `diy-search`, and Activate It (Ubuntu Terminal)
+
+Recent versions of Miniconda require explicitly accepting Anaconda's **Terms of Service (ToS)** for the `pkgs/main` and `pkgs/r` channels before `conda` will download or create environments non-interactively:
+
+```bash
+conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/main
+conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/r
 conda create --name diy-search "python=3.14.*" -c conda-forge -y
 conda activate diy-search
 ```
 
-### 3. Required Python Modules
-
-Install the core Python dependencies required by the retrieval engine, corpus builder, evaluation harness, and PyQt desktop interface:
+### 5. Upgrade `pip` and Install Dependencies (Ubuntu Terminal)
 
 ```bash
 python -m pip install --upgrade pip
 python -m pip install rank-bm25 PyQt5
 ```
 
-> **Note:** `format_dataset.py` also supports `nltk` (`nltk.stem.PorterStemmer`) when installed and includes a built-in suffix-stripping stemmer fallback so corpus generation and search run cleanly with zero extra setup. If you run PyQt5 inside WSL and plan to launch the graphical window directly from Linux, ensure WSLg (Windows 11 / updated WSL2) or an X server (`DISPLAY` configured) is available. Results evaluation and CLI/batch commands (`scripts/*.sh`, `backend_runner.py`, `app.py`) run without requiring a display server.
+### 6. Clone `cs410-project` (Ubuntu Terminal)
+
+```bash
+mkdir -p ~/projects && cd ~/projects
+git clone https://github.com/dgoralczyk/cs410-project.git
+cd cs410-project
+```
+
+### 7. Run the Application (Ubuntu Terminal)
+
+```bash
+python code/pyqt_tool_search_ui.py
+```
 
 ## Dataset & Corpus Generation
 
@@ -144,11 +226,13 @@ Running `code/format_dataset.py` (via `scripts/build_corpus.sh`) transforms `DIY
 ### Core Scoring & Invariant Considerations
 
 1. **BM25 Lexical Scoring with Relevance Guardrails:** Candidate retrieval computes BM25 lexical relevance and applies a relevance guardrail (`min_relevance_score` plus meaningful-token overlap checks, requiring $\ge 2$ overlapping meaningful query stems when a query has $\ge 2$ meaningful stems) before ranking so weakly matched or off-topic items are filtered out rather than promoted solely due to having zero required tools.
+
 2. **Separating Relevance from Tool Availability:** Rather than hard-filtering out projects when a user lacks a tool (which risks empty results or hiding useful projects), the system applies a linear missing-tool penalty (`penalty_weight`) proportional to the number of missing required tools:
 
-   $$\text{raw\_final\_score} = \text{base\_bm25} - \left(\vert\text{missing\_tools}\vert \times \text{penalty\_weight}\right)$$
+$$S_{\text{raw}} = S_{\text{BM25}} - \left(\lvert M \rvert \times w_{\text{penalty}}\right)$$
 
-3. **Optional Score Flooring (`--floor-zero`):** Raw penalized scores can become negative when BM25 match strength is low relative to missing-tool penalties. Supporting `--floor-zero` (`final_score = max(0.0, raw_final_score)`) lets callers inspect raw negative margins (`eval_default.json`) versus non-negative floored scores (`eval_floor_zero.json`) without altering ranking order.
+3. **Optional Score Flooring (`--floor-zero`):** Raw penalized scores (`raw_final_score`) can become negative when BM25 match strength (`base_bm25`) is low relative to missing-tool penalties. Supporting `--floor-zero` (`final_score = max(0.0, raw_final_score)`) lets callers inspect raw negative margins (`eval_default.json`) versus non-negative floored scores (`eval_floor_zero.json`) without altering ranking order.
+
 4. **Determinism & Invariant Verification:** Ranking order (`(-final_score, len(missing_tools), -base_bm25, doc_id)`), score calculation, and tie-breaking are deterministic across repeated runs and verified against mathematical invariants across all simulated queries via `scripts/verify_invariants.sh`.
 
 ## Key Improvements Over Original Design
@@ -299,6 +383,24 @@ Evaluation was executed across the 20-user test suite (`data/sim_20_users/`, 200
 4. **Verified Invariants & Determinism:** `results_analysis/invariant_verification.json` confirms `0` violations, `deterministic_match: true`, and `archived_mismatches: []` across all 200 simulated queries.
 
 ## Reproducing Experiments & Workflows
+
+### Script Permissions
+
+When you clone the GitHub repository, the `./scripts/*.sh` files should download with executable privileges set.
+
+Check whether the scripts are executable in your shell:
+
+```bash
+ls -l scripts/*.sh
+```
+
+If executable privileges are missing (for example, on a Windows `/mnt/c` mount or a filesystem that does not preserve executable bits), run:
+
+```bash
+chmod +x scripts/*.sh
+```
+
+### Run Pipeline Scripts
 
 All end-to-end steps can be reproduced using the POSIX shell scripts in `scripts/`:
 
